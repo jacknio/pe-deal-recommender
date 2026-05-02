@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/static/style.css?v=20260424h">
+  <link rel="stylesheet" href="/static/style.css?v=20260424i">
 </head>
 <body>
 
@@ -21,9 +21,9 @@
       <span class="brand-name">PE Deal Recommender</span>
     </div>
     <div class="topbar-actions">
-      <div class="skin-toggle" id="skin-toggle" role="tablist" aria-label="Visual skin">
-        <button data-skin="editorial" role="tab">A · EDITORIAL</button>
-        <button data-skin="terminal"  role="tab">B · TERMINAL</button>
+      <div class="skin-toggle" id="skin-toggle" role="tablist" aria-label="Theme">
+        <button data-skin="editorial" role="tab">Light</button>
+        <button data-skin="terminal"  role="tab">Dark</button>
       </div>
       <div class="mode-toggle" id="mode-toggle" role="tablist" aria-label="Mode">
         <button class="mode-btn active" data-mode="lp" onclick="switchMode('lp')" role="tab">LP Mode</button>
@@ -36,7 +36,6 @@
         </select>
       </label>
       <button class="btn-outline" id="btn-metrics" onclick="showMetrics()">Model Metrics</button>
-      <span class="model-version-tag" id="model-version-tag">Model: —</span>
     </div>
   </header>
 
@@ -309,6 +308,6 @@
     </main>
   </div>
 
-  <script src="/static/app.js?v=20260424h"></script>
+  <script src="/static/app.js?v=20260424i"></script>
 </body>
 </html>

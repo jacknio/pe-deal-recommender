@@ -1,4 +1,4 @@
-// ── Visual skin (A Editorial / B Terminal) ──────────────────────────────
+// ── Theme skin (Light / Dark) ───────────────────────────────────────────
 (function initSkin() {
   const saved = localStorage.getItem('skin') || 'editorial';
   applySkin(saved);
@@ -703,14 +703,6 @@ async function fetchRecommendations() {
     showError(e.message);
     return;
   }
-
-  const mv = recoData.model_versions || {};
-  const topbarTag = mv.primary
-    ? (Array.isArray(mv.members) && mv.members.length
-        ? `${mv.primary} · ${mv.members.join(' + ')}`
-        : mv.primary)
-    : `TT ${mv.two_tower || '—'} · DR ${mv.deep_ranker || '—'}`;
-  document.getElementById('model-version-tag').textContent = topbarTag;
 
   renderRecommendations(recoData);
   showView('view-recommendations');

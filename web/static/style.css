@@ -81,7 +81,7 @@ html, body {
   align-items: center;
   gap: 10px;
   min-width: 0;
-  flex: 0 1 auto;
+  flex: 0 0 auto;
 }
 
 .brand-icon {
@@ -1054,17 +1054,6 @@ body.theme-editorial .metrics-aside-card {
 .tag-risk-moderate     { background: rgba(245,158,11,0.15); color: #fbbf24; }
 .tag-risk-aggressive   { background: rgba(239,68,68,0.15); color: #f87171; }
 
-.model-version-tag {
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 12px;
-  color: var(--text-muted);
-  padding: 4px 10px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  flex: 0 0 auto;
-  white-space: nowrap;
-}
-
 .deal-gp {
   font-size: 13px;
   color: var(--text-muted);
@@ -1301,7 +1290,7 @@ body.theme-editorial .deal-card:hover {
   box-shadow: 0 4px 16px rgba(0,0,0,0.06);
 }
 
-/* ── A/B toggle control ──────────────────────────────────────────────── */
+/* ── Theme toggle control ─────────────────────────────────────────────── */
 .skin-toggle {
   display: inline-flex;
   background: var(--surface2);
@@ -1318,13 +1307,14 @@ body.theme-editorial .deal-card:hover {
   font-family: var(--font-sans);
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  padding: 5px 12px;
+  letter-spacing: 0;
+  padding: 5px 14px;
   border-radius: 999px;
   cursor: pointer;
   transition: background 0.15s, color 0.15s;
   white-space: nowrap;
   flex: 0 0 auto;
+  min-width: 58px;
 }
 .skin-toggle button.active {
   background: var(--text);
@@ -1575,7 +1565,6 @@ body.theme-terminal .deal-card.selected {
 }
 
 @media (max-width: 1180px) {
-  .model-version-tag { display: none; }
   .lp-region-pill { display: none; }
 }
 
