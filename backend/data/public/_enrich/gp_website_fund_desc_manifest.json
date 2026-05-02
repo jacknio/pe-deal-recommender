@@ -1,0 +1,59 @@
+{
+  "source": "gp_website_fund_desc",
+  "run_at": "2026-04-22T23:43:22.315552+00:00",
+  "firms_attempted": 20,
+  "firms_hit": 8,
+  "blocks_extracted": 499,
+  "miss_count": 12,
+  "misses": [
+    {
+      "firm": "Silver Lake",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Hellman & Friedman",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Francisco Partners",
+      "reason": "no_blocks_extracted"
+    },
+    {
+      "firm": "Advent International",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Insight Partners",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Vista Equity Partners",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Bain Capital",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "New Mountain",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Cerberus",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Warburg Pincus",
+      "reason": "no_fund_page_found"
+    },
+    {
+      "firm": "Clearlake",
+      "reason": "cloudflare_challenge"
+    },
+    {
+      "firm": "Berkshire Partners",
+      "reason": "no_fund_page_found"
+    }
+  ],
+  "note": "Raw block text only \u2014 downstream LLM pass needed to populate fund_name_best_match / sectors / geographies per GPWebsiteFundDesc schema (backend/data_pipeline/_enrich_schemas.py)."
+}

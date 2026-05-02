@@ -1,0 +1,317 @@
+{
+  "1567a24201ab10d972a869f2d188b7ec8898abff": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "1ae55b11f4e73fea102f83dfd5ce10511d8b69ea": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "1baf7f4f9143b5724f47694b4ba938d46a75f933": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America",
+      "Global"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Technology",
+      "Diversified",
+      "Financial Services",
+      "Energy",
+      "Other"
+    ],
+    "strategies": [
+      "Credit",
+      "Distressed",
+      "Buyout",
+      "Growth",
+      "Real Estate",
+      "Infrastructure",
+      "Secondaries",
+      "Fund-of-Funds",
+      "Other"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "230c10dde16bd59aa3638f706423338cd0b60443": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Consumer",
+      "Industrials",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 26000,
+    "target_fund_size_min_usd_millions": 2000
+  },
+  "40d3e1c4be70b53a30327bc471e9b3da39695617": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Consumer",
+      "Industrials",
+      "Financial Services",
+      "Energy",
+      "Diversified",
+      "Other"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit",
+      "Real Estate",
+      "Infrastructure",
+      "Fund-of-Funds",
+      "Other"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "41dae07f0435c5568f133a2b33c5846dff30dcb2": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Consumer",
+      "Industrials",
+      "Financial Services",
+      "Energy",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit",
+      "Real Estate",
+      "Infrastructure",
+      "Secondaries",
+      "Fund-of-Funds",
+      "Other"
+    ],
+    "target_fund_size_max_usd_millions": 27000,
+    "target_fund_size_min_usd_millions": 14800
+  },
+  "4eae5912e51ac53103d277fb5f395fb81a7227ac": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Growth",
+      "Buyout",
+      "Secondaries",
+      "Fund-of-Funds",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "4f5aae5c8a8dbf9f666cc9cbde36ee6ca8388fc5": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Industrials",
+      "Technology",
+      "Healthcare",
+      "Energy",
+      "Consumer",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Distressed",
+      "Credit",
+      "Real Estate",
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "633a74f5d793800c6e2802a1bf2f0da8529143a3": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer",
+      "Financial Services",
+      "Energy",
+      "Industrials",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit",
+      "Real Estate",
+      "Infrastructure",
+      "Distressed",
+      "Secondaries"
+    ],
+    "target_fund_size_max_usd_millions": 25000,
+    "target_fund_size_min_usd_millions": 5400
+  },
+  "69da45eaeb7b0027f472ff4830c2f0e7f58d4cb4": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 22000,
+    "target_fund_size_min_usd_millions": 20000
+  },
+  "80248c3c8c0b7038c8776e109e67a762f3390bf9": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Consumer",
+      "Financial Services",
+      "Other"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit",
+      "Real Estate",
+      "Infrastructure",
+      "Other"
+    ],
+    "target_fund_size_max_usd_millions": 13000,
+    "target_fund_size_min_usd_millions": 13000
+  },
+  "ba509c30e664fc1f1c0c71c1374d760f7a4c13eb": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services",
+      "Consumer"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "c317cfd86359621ad06bd11129a0ddd0609b3a15": {
+    "geographies": [
+      "Global",
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Secondaries",
+      "Fund-of-Funds",
+      "Other"
+    ],
+    "target_fund_size_max_usd_millions": 22700,
+    "target_fund_size_min_usd_millions": 4000
+  },
+  "eb570ef2767bc5e0ee0afe1230dee2ed63eeeb81": {
+    "geographies": [
+      "Europe",
+      "North America",
+      "Asia-Pacific"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Industrials",
+      "Energy",
+      "Other"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Venture",
+      "Credit",
+      "Infrastructure"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  }
+}

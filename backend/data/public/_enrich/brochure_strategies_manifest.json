@@ -1,0 +1,10 @@
+{
+  "source": "brochure_strategies",
+  "run_at": "2026-04-22T10:05:07.364713+00:00",
+  "row_count": 14,
+  "coverage_pct": 1.34,
+  "filter_population_size": 1047,
+  "errors": 1,
+  "extraction_method": "claude_code_subagents_v1",
+  "notes": "15-GP extraction across 2 rounds. 1 failure: CVC (ERA filer, no Part 2A exists). Schema-valid rate: 14/15."
+}

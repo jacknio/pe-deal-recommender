@@ -1,0 +1,670 @@
+# Pension-site URL registry for data_pipeline scrapers.
+#
+# Each pension entry specifies:
+#   url          : the page to fetch
+#   source_type  : one of { "html_table", "xlsx", "pdf" }
+#   lp_name      : the investor name to stamp in the output
+#   notes        : human-readable description of where the data lives
+#
+# When source_type is "html_table", scrapers parse the page with
+# BeautifulSoup. For "xlsx" / "pdf", scrapers download the file and
+# parse with pandas.read_excel or pdfplumber respectively.
+#
+# Discovery via Claude-in-Chrome + WebSearch on 2026-04-19.
+
+pensions:
+  calpers:
+    lp_name: "CalPERS"
+    url: "https://www.calpers.ca.gov/investments/about-investment-office/investment-organization/pep-fund-performance"
+    source_type: html_table
+    notes: >
+      HTML table directly on the page with columns
+      Fund / Vintage Year / Capital Committed / Cash In / Cash Out /
+      Cash Out & Remaining Value / Net IRR / Investment Multiple.
+      As of Sep 30, 2025. Includes failed funds (marked N/M in IRR).
+
+  calstrs:
+    lp_name: "CalSTRS"
+    url: "http://www.calstrs.com/files/b9c9172e8/INV+2025-09+Item+06.01+-+CalSTRS+Report+Pursuant+to+AB2833.pdf"
+    url_performance: "https://www.calstrs.com/files/5c3703f7c/CalSTRSPrivateEquityPerformanceReportFYE2024.pdf"
+    source_type: pdf
+    notes: >
+      CalSTRS AB 2833 Report (California Government Code §7514.7) — FY2024
+      Investment Committee release, September 2025. Two-part tabular PDF:
+      Part A = commitments since Jan 1 2017 (~200 funds), Part B = pre-2017
+      (~200 funds). Full IRR/multiple coverage.
+
+  nyscrf:
+    lp_name: "NYSCRF"
+    url_template: "https://www.osc.ny.gov/files/common-retirement-fund/pdf/{month}-{year}.pdf"
+    url: "https://www.osc.ny.gov/files/common-retirement-fund/pdf/october-2025.pdf"
+    source_type: pdf_monthly
+    notes: >
+      NY Office of State Comptroller publishes monthly PDF transaction reports.
+      URL pattern {month}-{year}.pdf (e.g. october-2025.pdf, december-2025.pdf).
+      Each PDF lists new/increased commitments + reductions for that month.
+      Scraper fetches last 24 months and aggregates.
+
+  wsib:
+    lp_name: "WSIB"
+    url: "https://www.sib.wa.gov/docs/reports/quarterly/qr063025.pdf"
+    url_index: "https://www.sib.wa.gov/reports.html"
+    source_type: pdf_quarterly
+    notes: >
+      Washington State Investment Board — quarterly performance reports.
+      Pattern qrMMDDYY.pdf on /docs/reports/quarterly/. Index page at reports.html.
+      Report contains PE partnership fund list with IRR + multiple + vintage.
+
+  oregon_perf:
+    lp_name: "Oregon PERF"
+    url: "https://www.oregon.gov/treasury/invested-for-oregon/Documents/Invested-for-OR-Performance-and-Holdings/2025/OPERF_Private_Equity_Portfolio_-_Quarter_3_2025.pdf"
+    source_type: pdf_annual
+    notes: >
+      Oregon Treasury Investment Office — annual PE fund performance report
+      (PDF). Contains fund name / vintage / committed / distributions / net
+      IRR / TVPI multiple per partnership.
+
+  psers:
+    lp_name: "PSERS"
+    url: "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/fy-2025-26/psers%20portfolio%20quarterly%20public%20disclosure%20report%20q3-25.pdf"
+    source_type: pdf_annual
+    notes: >
+      Pennsylvania PSERS — annual Private Markets Combined Portfolio Report
+      listing fund / vintage / committed / called / distributed / NAV /
+      IRR / multiple.
+
+  florida_sba:
+    lp_name: "Florida SBA"
+    url: "https://www.sbafla.com/media/zxxprkng/2023-2024-air-draft3625-final-updated.pdf"
+    url_alt: "https://www.sbafla.com/media/kltivh2o/2023-q4-alternative-asset-status-performance-report.pdf"
+    source_type: pdf_annual
+    notes: >
+      Florida SBA — Annual Investment Report PDFs + quarterly Alternative
+      Asset Status Performance Reports. The quarterly alt-asset reports
+      have the richest PE partnership-level data (IRR + multiple + vintage
+      per fund).
+
+  texas_trs:
+    lp_name: "Texas TRS"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Texas Teacher Retirement System — fund-level partnership holdings are
+      NOT publicly published. Open-records request required for detailed data.
+      Skipped in v1; can be added manually via an internal extract under the
+      private profile.
+
+  # ─── US State/Municipal cohort (Agent A) ────────────────────────────────────
+
+  colorado_pera:
+    lp_name: "Colorado PERA"
+    url: "https://content.copera.org/wp-content/uploads/2025/06/Private-Equity-Holdings.pdf"
+    source_type: pdf_annual
+    notes: >
+      Colorado PERA publishes an annual Private Equity Holdings PDF (copera.org).
+      As of December 31, 2024. Lists each partnership: Vintage Year, Capital
+      Committed ($M), Net IRR (%), Investment Multiple. ~100+ fund entries.
+      Required by Colorado Revised Statute §24-51-213(3). Country: USA.
+
+  nj_doi:
+    lp_name: "NJ DOI"
+    url: "https://www.nj.gov/treasury/doinvest/pdf/DirectorsReport/2025/October2025.pdf"
+    url_index: "https://www.nj.gov/treasury/doinvest/directorsreports.shtml"
+    source_type: pdf_monthly
+    notes: >
+      New Jersey Division of Investment — monthly Investment Reporting Package PDF.
+      Includes fund-level Private Equity section: Fund Name, Vintage, Commitment,
+      Funded, Remaining Commitment, Distributions, NAV. October 2025 edition.
+      URL pattern DirectorsReport/{year}/{month}{year}.pdf. Country: USA.
+
+  minnesota_sbi:
+    lp_name: "Minnesota SBI"
+    url: "https://msbi.us/sites/default/files/2026-02/3q_2025_sbi_private_markets_asset_listing.pdf"
+    url_index: "https://msbi.us/asset-listings"
+    source_type: pdf_quarterly
+    notes: >
+      Minnesota State Board of Investment — quarterly Private Markets Asset Listing.
+      Q3 2025 (as of September 30, 2025). Lists all PE, private credit, real assets
+      fund commitments with Vintage Year, Commitment ($M), Contributions, Distributions,
+      Market Value, IRR, Multiple (TVPI). Published quarterly at msbi.us/asset-listings.
+      Country: USA.
+
+  virginia_vrs:
+    lp_name: "Virginia VRS"
+    url: "https://www.varetire.org/media/shared/pdf/publications/2024-investment-highlights.pdf"
+    url_annual: "https://www.varetire.org/investments/"
+    source_type: pdf_annual
+    notes: >
+      Virginia Retirement System — annual Investment Highlights and Annual Report PDFs
+      from varetire.org. Private equity is the second-largest asset class ($20B).
+      Fund-level PE data may appear in the supplemental investment schedule; check
+      the Investments section at varetire.org for the most current full CAFR.
+      Country: USA.
+
+  illinois_trs:
+    lp_name: "Illinois TRS"
+    url: "https://www.trsil.org/investments/portfolio-information"
+    source_type: html_table
+    notes: >
+      Illinois Teachers' Retirement System — Portfolio Information page at trsil.org
+      lists private capital fund-level data updated monthly. PE target is 15% of the
+      $77.2B fund (~$13.3B PE). Fund list includes vintage year, commitment, and
+      performance by category (corporate finance, venture capital, special situations).
+      Country: USA.
+
+  maryland_srps:
+    lp_name: "Maryland SRPS"
+    url: "https://sra.maryland.gov/comprehensive-annual-financial-reports"
+    source_type: pdf_annual
+    notes: >
+      Maryland State Retirement and Pension System — annual Comprehensive Financial
+      Report (CAFR) from sra.maryland.gov. PE portfolio is ~$15B of the $73.5B fund.
+      The CAFR investment section includes the Schedule of PE partnership holdings
+      with vintage year, committed capital, contributions, distributions, NAV, IRR.
+      Country: USA.
+
+  tennessee_tcrs:
+    lp_name: "Tennessee TCRS"
+    url: "https://treasury.tn.gov/Portals/0/Documents/Retirement/CAFR%20Reports/2025/2025TCRSReport_Full%20Report.pdf"
+    source_type: pdf_annual
+    notes: >
+      Tennessee Consolidated Retirement System — 2025 Annual Comprehensive Financial
+      Report PDF from treasury.tn.gov. Fund returned 10.20% for FY2025. PE partnership
+      schedule appears in the investment section with fund name, vintage, commitment,
+      contributions, distributions, fair value, net IRR, and multiple. Country: USA.
+
+  wisconsin_swib:
+    lp_name: "Wisconsin SWIB"
+    url: "https://docs.legis.wisconsin.gov/misc/mandatedreports/2025/state_of_wisconsin_investment_board/2025_goals_strategies_and_performance_report_received_3_31_2025.pdf"
+    url_publications: "https://www.swib.state.wi.us/publications"
+    source_type: pdf_annual
+    notes: >
+      Wisconsin State Investment Board — annual Goals, Strategies & Performance Report.
+      Submitted to Legislature per §25.17(14m) Wis. Stat. Contains PE fund-level
+      performance data. Also see the biennial Legislative Audit Bureau report for
+      detailed fund listings. Country: USA.
+
+  lacera:
+    lp_name: "LACERA"
+    url: "https://www.lacera.com/accountability/investment-holdings"
+    source_type: html_table
+    notes: >
+      Los Angeles County Employees Retirement Association — Investment Holdings page
+      at lacera.com. Publishes quarterly illiquid-assets listing including private
+      equity partnerships with fund name, vintage year, commitment, contributions,
+      distributions, NAV, IRR, multiple. ~$12B PE portfolio. Country: USA.
+
+  sfers:
+    lp_name: "SFERS"
+    url: "https://cdn.mysfers.org/uploads/2025/05/051425-14-Public-Equity-Update.pdf"
+    url_investments: "https://mysfers.org/about-sfers/investments/"
+    source_type: pdf_quarterly
+    notes: >
+      San Francisco Employees' Retirement System — board meeting investment update PDFs
+      at mysfers.org. The PE section of quarterly investment reports includes fund-level
+      data. SFERS manages a $27B fund with PE as a significant allocation. Check the
+      Investments section for the most recent PE performance deck. Country: USA.
+
+  nycers:
+    lp_name: "NYCERS"
+    url: "https://comptroller.nyc.gov/wp-content/uploads/documents/06.18.2025-NYC-Employees-Retirement-System-Investment-Meeting-Agenda-Package-Public-v2-1.pdf"
+    url_monthly: "https://comptroller.nyc.gov/wp-content/uploads/documents/Monthly-Performance-Review-Material_05-2025-NYCERS.pdf"
+    source_type: pdf_quarterly
+    notes: >
+      New York City Employees' Retirement System — quarterly PE performance report and
+      monthly performance review PDFs from the NYC Comptroller's office. Includes
+      "Private Equity Fund Supplemental Details" section with fund-level IRR and TVPI.
+      NYCERS total fund is $102.5B (June 30, 2025). Country: USA.
+
+  nyc_trs:
+    lp_name: "NYC TRS"
+    url: "https://comptroller.nyc.gov/wp-content/uploads/documents/Monthly-Performance-Review-Material_10-2025-TRS.pdf"
+    url_index: "https://www.trsnyc.org/memberportal/Publications/finance"
+    source_type: pdf_monthly
+    notes: >
+      New York City Teachers' Retirement System — monthly Performance Review PDFs from
+      the NYC Comptroller's office. Private Equity Fund Supplemental Details section
+      contains fund-level data: vintage, commitment, contributions, distributions, NAV,
+      net IRR, TVPI. TRS manages QPP with PE at ~7% of allocation. Country: USA.
+
+  sdcera:
+    lp_name: "SDCERA"
+    url: "https://content.sdcera.org/wp-content/uploads/2025/11/2025-ACFR-FINAL-DRAFT-web.pdf"
+    source_type: pdf_annual
+    notes: >
+      San Diego County Employees Retirement Association — 2025 Annual Comprehensive
+      Financial Report PDF from sdcera.org. Fund returned 11.2% for FY2025; trust
+      fund assets at $19.7B. PE partnership schedule in investment section includes
+      fund name, vintage year, commitment, contributions, distributions, fair value,
+      net IRR, TVPI. Country: USA.
+
+  ohio_strs:
+    lp_name: "Ohio STRS"
+    url: "https://www.strsoh.org/_pdfs/annual-reports/50-143-22.pdf"
+    url_investments: "https://www.strsoh.org/about/investments.html"
+    source_type: pdf_annual
+    notes: >
+      Ohio State Teachers Retirement System — annual CAFR from strsoh.org. The
+      investment section includes PE partnership schedule with fund-level data.
+      Check strsoh.org/about/investments.html for the most recent annual report URL.
+      Country: USA.
+
+  arizona_srs:
+    lp_name: "Arizona SRS"
+    url: "https://www.azasrs.gov/sites/default/files/pdf/IC%20paacket%203-13-24.pdf"
+    url_reports: "https://www.azasrs.gov/content/investment-program-reports"
+    source_type: pdf_quarterly
+    notes: >
+      Arizona State Retirement System (ASRS) — quarterly Investment Committee
+      presentation PDFs from azasrs.gov. $8B PE allocation focused on upper-mid and
+      lower-mid market. Fund-level data in ASRS General Investment Consultant Reports
+      quarterly. See investment-program-reports page for latest PDFs. Country: USA.
+
+  # Skipped US LPs (no fund-level public disclosure found):
+  # massachusetts_prit: MassPRIM/PRIT fund — CAFR published but PE data is aggregate
+  #   only; fund-level commitment list not publicly disclosed.
+  # ohio_pers: OPERS — PE policy documents available but fund-level holdings list
+  #   not found in public disclosures within the 15-minute budget.
+
+  # ─── Canadian plans cohort (Agent B) ────────────────────────────────────────
+  # NOTE: All 8 Canadian plans disclose at asset-class level only. Canadian law
+  # does not require fund-level LP commitment disclosure. Scrapers are
+  # forward-compatible stubs that return empty DataFrames until fund-level data
+  # is obtained via other means (FOIA-equivalent, direct LP engagement, etc.).
+  # Currency for all Canadian plans: CAD → USD conversion factor 0.75 applied
+  # inside each scraper if/when rows are extracted.
+
+  cppib:
+    lp_name: "CPPIB"
+    url: "https://www.cppinvestments.com/wp-content/uploads/2024/07/CPP-Investments-F2024-Annual-Report.pdf"
+    source_type: pdf_annual
+    notes: >
+      CPP Investments 2024 Annual Report (25 YEARS OF INVESTING). Net assets
+      CAD $632.3B; PE return 10.4%. Annual report contains narrative PE sections
+      but NO fund-by-fund schedule of LP partnership commitments with vintage
+      years, commitment amounts, or IRR. Canadian law does not require this
+      disclosure. Scraper is a forward-compatible stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin (asset-class level only).
+
+  otpp:
+    lp_name: "OTPP"
+    url: "https://www.otpp.com/en-ca/investments/our-investments/"
+    url_annual: "https://www.otpp.com/en-ca/about-us/news-and-insights/2026/ontario-teachers-announces-positive-2025-results/"
+    source_type: not_fund_level
+    notes: >
+      Ontario Teachers' Pension Plan — Teachers' Private Capital platform
+      (C$36B). OTPP publishes annual reports and an "Our Investments" page
+      listing direct portfolio companies (PODS, Munchkin, GFL Environmental, etc.)
+      but does NOT publish a fund-by-fund LP partnership schedule with vintage
+      years, commitment amounts, or IRR. No fund-level PDF found in 15 min
+      investigation. Scraper is a forward-compatible stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  omers:
+    lp_name: "OMERS"
+    url: "https://www.omers.com/annual-reporting"
+    url_pdf: "https://assets.ctfassets.net/iifcbkds7nke/5OztNpgLj8CYFk82WvjfPO/cba24b46e93d95dd46e76a33f1ba413d/OMERS_2024_Annual_Report_Highlights.pdf"
+    url_pe: "https://www.omersprivateequity.com/investments"
+    source_type: not_fund_level
+    notes: >
+      OMERS 2024 Annual Report. Net assets CAD $138.2B; PE return 9.5%.
+      OMERS Private Equity page (omersprivateequity.com/investments) lists
+      portfolio company names and sectors for direct investments, not LP fund
+      commitments. No fund-by-fund PE partnership schedule publicly available.
+      Scraper is a forward-compatible stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  psp_investments:
+    lp_name: "PSP Investments"
+    url: "https://www.investpsp.com/media/filer_public/03-our-performance/annual-report-2024/pdf/PSP-2024-annual-report-en.pdf"
+    url_fin: "https://www.investpsp.com/media/filer_public/03-our-performance/annual-report-2024/pdf/PSP-2024-annual-report-Public-Sector-Complete-Financial-Statements-en.pdf"
+    source_type: pdf_annual
+    notes: >
+      PSP Investments 2024 Annual Report. PE net AUM CAD $40.4B; 5-year annualized
+      return 14.8%. Annual report and separate Financial Statements cover PE
+      at asset-class level with no individual fund names, vintage years, or IRR.
+      No fund-level schedule found in either PDF. Scraper is a forward-compatible
+      stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  bci:
+    lp_name: "BCI"
+    url: "https://www.bci.ca/wp-content/uploads/2024/08/PrE-Program-FS-2024_Secured.pdf"
+    url_inventory: "https://uberflip.bci.ca/i/1540085-bci-investment-inventory-2025/0?"
+    url_portfolio: "https://www.bci.ca/investments-performance/portfolio/private-equity/our-portfolio/"
+    source_type: not_fund_level
+    notes: >
+      BC Investment Management Corporation. PE Program Financial Statements
+      (December 2024) are password-protected ("_Secured.pdf"). Investment
+      Inventory (2025) requires Uberflip registration/login. Portfolio page
+      shows direct investment company names (not fund partnerships). No
+      publicly-parseable fund-level data found. Scraper is a forward-compatible
+      stub — returns empty DataFrame. Place an unprotected PDF in
+      backend/data/_raw/bci/ to activate.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  aimco:
+    lp_name: "AIMCo"
+    url: "https://2024.annualreports.aimco.ca/"
+    url_financial: "https://2024.annualreports.aimco.ca/financial-statements"
+    source_type: not_fund_level
+    notes: >
+      Alberta Investment Management Corporation. 2024 Annual Report (online
+      HTML + financial statements). Core PE portfolio CAD $11.8B; 2024 return
+      12.9%. Report describes PE strategy (fund investments + co-investments)
+      at high level but NO fund-by-fund LP partnership schedule. No fund-level
+      PDF/table found in 15-min investigation. Scraper is a forward-compatible
+      stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  cdpq:
+    lp_name: "CDPQ"
+    url: "https://www.lacaisse.com/sites/default/files/medias/pdf/en/ra/2024_cdpq_annual_report.pdf"
+    url_fr: "https://brochureppqc-certif.cdpq.com/sites/default/files/medias/pdf/en/ra/2024_cdpq_annual_report.pdf"
+    url_portal: "https://www.lacaisse.com/en/performance/annual-reports/2024"
+    source_type: pdf_annual
+    notes: >
+      Caisse de dépôt et placement du Québec — 2024 Annual Report (English
+      edition confirmed publicly accessible). Net assets CAD $473B; PE return
+      17.2%. Report (and French edition) contain PE strategy narratives and
+      asset-class level data only — no fund-by-fund schedule of LP partnership
+      commitments with vintage years, commitment amounts, or IRR. CDPQ's PE
+      strategy focuses on "institutionalizing international partnerships" but
+      this is not disclosed at fund level. Scraper is a forward-compatible stub
+      — returns empty DataFrame. French column header variants handled in parser.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  hoopp:
+    lp_name: "HOOPP"
+    url: "https://hoopp.com/docs/default-source/investments-library/annual-reports/hoopp-2024-annual-report.pdf"
+    url_results: "https://hoopp.com/investments/pension-plan-performance/annual-results/2024"
+    source_type: pdf_annual
+    notes: >
+      Healthcare of Ontario Pension Plan — 2024 Annual Report PDF. Net assets
+      CAD $123B; PE return 12.7% ($1.9B income). Annual report covers PE
+      performance at asset-class level; no fund-by-fund LP partnership schedule
+      with vintage years, commitment amounts, or IRR is publicly disclosed.
+      HOOPP focuses on liability-matching; alternatives are aggregated in
+      public reporting. Scraper is a forward-compatible stub — returns empty DataFrame.
+      Currency if activated: CAD → USD × 0.75. Country: CAN. Region: North America.
+      Data tier: thin.
+
+  # ─── Nordic + Ireland cohort (Agent C) ──────────────────────────────────────
+
+  nbim:
+    lp_name: "NBIM"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Norges Bank Investment Management (Government Pension Fund Global, Norway).
+      NBIM does NOT have a private equity mandate. The Norwegian Finance Ministry
+      rejected NBIM's request to invest in PE funds (April 2024). Holdings list at
+      https://www.nbim.no/en/investments/all-investments/ covers listed equities,
+      bonds, and unlisted real estate only — no PE fund commitments exist to scrape.
+      SKIPPED. Country: NOR. Region: Europe.
+
+  ap1:
+    lp_name: "AP1"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Första AP-fonden (First Swedish National Pension Fund). AP1 was liquidated
+      as part of the 2025 Swedish buffer fund reform; its assets were divided
+      between AP3 and AP4 (effective April 2025). Prior to dissolution, AP1
+      published annual reports (PDF at ap1.se) with PE allocation totals but NO
+      fund-level commitment list. Fund-level PE data was never publicly disclosed.
+      SKIPPED. Country: SWE. Region: Europe.
+
+  ap2:
+    lp_name: "AP2"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Andra AP-fonden (Second Swedish National Pension Fund). Annual reports
+      at ap2.se show PE/alternatives as an asset-class aggregate (% of portfolio)
+      but do NOT publish individual fund commitment lists. PE is ~9% of a SEK 459bn
+      portfolio (~SEK 41bn ≈ USD 3.7bn). No fund-level disclosure found after 15 min.
+      SKIPPED. Country: SWE. Region: Europe.
+
+  ap3:
+    lp_name: "AP3"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Tredje AP-fonden (Third Swedish National Pension Fund). Annual reports at
+      ap3.se publish PE allocation totals but NOT individual fund commitment lists.
+      Similar disclosure regime to AP2. SKIPPED.
+      Country: SWE. Region: Europe.
+
+  ap4:
+    lp_name: "AP4"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Fjärde AP-fonden (Fourth Swedish National Pension Fund). Absorbed AP1's
+      assets in the 2025 reform. Annual reports at ap4.se do not include fund-level
+      PE commitment lists. SKIPPED. Country: SWE. Region: Europe.
+
+  ap6:
+    lp_name: "AP6"
+    url: "https://ap2.se/wp-content/uploads/2026/02/AP6-Innehavslista_Aktier-och-andelar_2025-12-31.pdf"
+    url_annual_report: "https://ap2.se/wp-content/uploads/2026/01/AP6_AR_en_2024_liten.pdf"
+    source_type: pdf_holdings_list
+    notes: >
+      Sjätte AP-fonden (Sixth Swedish National Pension Fund) — PE-only Swedish
+      buffer fund, merged into AP2 in 2025. Holdings list (Innehavslista) published
+      at ap2.se lists fund names and capital share % only. Commitment amounts, IRR,
+      and multiples are NOT disclosed. Data tier: thin. Currency: SEK (not
+      applicable — no amounts disclosed). Country: SWE. Region: Europe.
+
+  ap7:
+    lp_name: "AP7"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Sjunde AP-fonden (Seventh Swedish National Pension Fund) — manages the
+      premium pension default fund (AP7 Såfa). Invests predominantly in listed
+      global equities with leverage; has no direct PE fund commitment program.
+      SKIPPED. Country: SWE. Region: Europe.
+
+  varma:
+    lp_name: "Varma"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Varma Mutual Pension Insurance Company (Finland). Annual reports at varma.fi
+      publish PE as an asset-class aggregate (private equity ~7% of EUR 60.9bn AUM).
+      Fund-level commitment lists are NOT publicly disclosed. SKIPPED.
+      Country: FIN. Region: Europe.
+
+  ilmarinen:
+    lp_name: "Ilmarinen"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Ilmarinen Mutual Pension Insurance Company (Finland). Annual reports at
+      ilmarinen.fi publish PE/alternatives as aggregate. Fund-level commitment
+      lists NOT publicly disclosed. SKIPPED. Country: FIN. Region: Europe.
+
+  isif:
+    lp_name: "ISIF"
+    url: "https://www.ntma.ie/annualreport2024/documents/Portfolio-Ireland-Strategic-Investment-fund.pdf"
+    url_2022: "https://www.ntma.ie/annualreport2022/documents/Portfolio-of-Investments-ISIF.pdf"
+    source_type: pdf_annual
+    notes: >
+      Ireland Strategic Investment Fund (NTMA). The NTMA Annual Report publishes a
+      detailed "Portfolio of Investments" PDF listing all ISIF Irish Portfolio
+      commitments with fund name, commitment year (vintage), and original commitment
+      in EUR millions. Pages 2–13 of the 2024 document contain the Irish Portfolio
+      Schedule of Original Commitments (150+ entries across Climate, Food & Agri,
+      Housing, Technology, Life Sciences, and Venture sectors). IRR and multiples
+      are NOT disclosed. Currency: EUR → USD at 2024 average rate 1.085.
+      Country: IRL. Region: Europe. Data tier: partial.
+
+  # ── Asia-Pacific (Agent D) ──────────────────────────────────────────────
+  nz_super:
+    lp_name: "NZ Super"
+    url: "https://nzsuperfund.nz/publications/disclosures/annual-equity-listings/"
+    url_data: "https://nzsuperfund.nz/public/assets/Uploads/Equity-Listings/Portfolio-Holdings-30-June-2025.xlsx"
+    source_type: xlsx
+    currency: NZD
+    notes: >
+      New Zealand Superannuation Fund — publishes biannual portfolio disclosure
+      XLSX listing listed equities, direct investments, and external investment
+      mandates (which include private equity / private market fund commitments).
+      URL follows pattern Portfolio-Holdings-{DD}-{Month}-{YYYY}.xlsx.
+      Currency: NZD. IRR not disclosed; commitment amounts in NZD millions.
+      Scraper extracts rows where investment_type indicates "Private Markets"
+      or "Alternative Assets" or fund name contains PE-style keywords.
+
+  australian_super:
+    lp_name: "AustralianSuper"
+    url: "https://www.australiansuper.com/investments/what-we-invest-in"
+    url_data: "https://www.australiansuper.com/-/media/australian-super/files/investments/portfolio-holdings/balanced-option-portfolio-holdings.csv"
+    source_type: csv
+    currency: AUD
+    notes: >
+      AustralianSuper — Australia's largest super fund (~$340B AUM). Required
+      by APRA's Your Future Your Super to publish portfolio holdings twice yearly
+      (within 90 days of 30 June and 31 December). Files available as CSV and
+      in web format. Balanced option holds the majority of PE. The private equity
+      sub-class is under "Unlisted Equity" in the disclosure. IRR not in PHD.
+      Currency: AUD.
+
+  unisuper:
+    lp_name: "UniSuper"
+    url: "https://www.unisuper.com.au/investments/our-investment-options/option-holdings"
+    url_data: "https://www.unisuper.com.au/api/sitecore/investment/GetPortfolioHoldingsFile"
+    source_type: xlsx
+    currency: AUD
+    notes: >
+      UniSuper — university sector super fund (~$135B AUM). Publishes biannual
+      portfolio holdings disclosure required under APRA YFYS. API endpoint
+      returns XLSX. Separate calls per investment option; Balanced option
+      is the main one. IRR not in PHD. Currency: AUD.
+
+  aware_super:
+    lp_name: "Aware Super"
+    url: "https://aware.com.au/member/what-we-offer/investments/what-we-invest-in/portfolio-holdings-disclosure"
+    url_data: "https://aware.com.au/content/dam/aware/au/en/documents/member/disclosure/phd/portfolio-holdings-disclosure/Accumulation-High-Growth.xlsx"
+    source_type: xlsx
+    currency: AUD
+    notes: >
+      Aware Super (formerly First State Super) — ~$180B AUM. APRA YFYS
+      portfolio holdings disclosed biannually. High-Growth option carries
+      the bulk of private equity / alternative allocations. XLSX files served
+      from CDN. IRR not in PHD. Currency: AUD.
+
+  future_fund_au:
+    lp_name: "Future Fund"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Future Fund (Australia) — publishes quarterly portfolio update PDFs with
+      asset-class aggregate allocations only. No per-fund PE commitment detail
+      is disclosed in any public document. Skipped in v1; may be obtainable
+      via direct engagement or Freedom of Information request.
+
+  korea_nps:
+    lp_name: "Korea NPS"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Korea National Pension Service — English annual report (2024 NPS SR ENG)
+      contains only aggregate PE allocation figures (e.g. "alternative investments
+      15.5% of AUM"). Fund-level partnership data is published in Korean-only
+      supplementary annexes without machine-readable structure. Skipped in v1;
+      a Korean-language parsing agent could extract fund-level rows in a future
+      pass.
+
+  # ── UK LGPS Pools (Agent E) ────────────────────────────────────────────────
+  # Currency note: all GBP amounts are converted to USD at 1.27 (Q1 2026).
+  # Disclosure note: UK LGPS pools do not publish per-fund IRR or investment
+  # multiples. net_irr and investment_multiple will be NaN (data_quality: partial).
+
+  brunel:
+    lp_name: "Brunel Pension Partnership"
+    url: "https://www.brunelpensionpartnership.org/wp-content/uploads/2024/07/Private-Markets-FOI-March-2024.xlsx"
+    url_annual_report: "https://www.brunelpensionpartnership.org/wp-content/uploads/2024/03/Brunel-Pension-Partnership-Annual-Report-Financial-Statements-2024.pdf"
+    source_type: xlsx_foi
+    currency: GBP
+    fx_to_usd: 1.27
+    notes: >
+      Brunel Pension Partnership — Freedom of Information (FOI) response XLSX
+      listing private markets fund holdings as of March 2024. Columns include
+      fund name, asset class, cycle/vintage, and committed GBP amount. Per-fund
+      IRR and multiples are NOT disclosed publicly (data_quality: partial).
+      Annual report URL included as a secondary reference but contains only
+      aggregate-level PE figures. GBP converted to USD at 1.27 (Q1 2026).
+      Source page: https://www.brunelpensionpartnership.org/document/private-market-portfolios/
+
+  border_to_coast:
+    lp_name: "Border to Coast"
+    url: "https://www.bordertocoast.org.uk/wp-content/uploads/2025/07/Border-to-Coast-Annual-Report-and-Accounts-2024-25.pdf"
+    url_fallbacks:
+      - "https://www.bordertocoast.org.uk/wp-content/uploads/2024/07/Border-to-Coast-Annual-Report-and-Accounts-2023-2024.pdf"
+    source_type: pdf_annual
+    currency: GBP
+    fx_to_usd: 1.27
+    notes: >
+      Border to Coast Pensions Partnership — annual report PDF. Typically
+      contains a schedule of private equity fund commitments by series, with
+      fund names and committed GBP amounts. Per-fund IRR and investment
+      multiples are NOT disclosed (data_quality: partial). Series 1 = 2019,
+      Series 2 = 2021, Series 3 = 2023 vintage proxy mapping used. GBP
+      converted to USD at 1.27 (Q1 2026).
+      Publications page: https://www.bordertocoast.org.uk/publications/
+
+  london_civ:
+    lp_name: "London CIV"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      London CIV — holds 8 private markets sub-funds but does NOT publish
+      underlying LP fund-level PE commitments with per-fund detail. Holdings
+      published twice yearly (Jun/Dec) show sub-fund level only, not individual
+      GP partnerships. SKIPPED: no fund-level attribution available.
+      Reference: https://londonciv.org.uk/our-funds
+
+  lgps_central:
+    lp_name: "LGPS Central"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      LGPS Central — annual reports and transparency reports disclose only
+      aggregate private equity figures (e.g. total committed by vintage cycle)
+      without per-GP-fund breakdown. The Public Transparency Report 2025 does
+      not contain a fund-level PE schedule with IRR/multiples. SKIPPED: no
+      fund-level data available publicly.
+      Reference: https://www.lgpscentral.co.uk/documents/Public-Full-Transparency-Report-LGPS-Central-1.pdf
+
+  lpp:
+    lp_name: "LPP"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      Local Pensions Partnership (LPP / LPPI) — annual report URL redirects
+      to the LPPI homepage (lppi.co.uk) rather than a direct document. LPPI
+      publishes ACS reports and Assessment of Value reports but these do not
+      contain fund-level PE commitment schedules with per-fund IRR/multiples.
+      SKIPPED: fund-level data not publicly accessible.
+      Reference: https://lppi.co.uk/
+
+  access_pool:
+    lp_name: "ACCESS Pool"
+    url: null
+    source_type: not_publicly_available
+    notes: >
+      ACCESS Pool — delegates PE allocation to Adams Street and HarbourVest as
+      named allocators. Annual reports disclose total mandate sizes (~£500m/yr
+      average per allocator) but do NOT list individual underlying fund names
+      or commitment amounts. SKIPPED: disclosure is at allocator level only,
+      not per-GP-fund.
+      Reference: https://www.accesspool.org/access-programme/annual-report-2024-25/

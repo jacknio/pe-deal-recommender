@@ -1,0 +1,17 @@
+# LightGBM model text dumps must stay LF — CRLF breaks the parser
+*.txt text eol=lf
+backend/models/**/*.txt binary
+# Ditto for isotonic / artifact pickles + PyTorch state dicts
+*.pkl binary
+*.pt binary
+# Unified-diff patches: byte offsets + context hashes break under
+# CRLF↔LF conversion. Keep on LF regardless of the consumer's autocrlf.
+*.patch text eol=lf
+# Python sources + YAML / JSON / CSV configs — LF everywhere so patches
+# and diffs don't pick up spurious whitespace changes on Windows.
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.md text eol=lf

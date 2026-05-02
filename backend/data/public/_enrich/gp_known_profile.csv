@@ -1,0 +1,87 @@
+cik,firm_name,strategies,sectors,geographies,target_fund_size_min_usd_millions,target_fund_size_max_usd_millions,extraction_source_sha1
+,Warburg Pincus,Buyout;Growth,Technology;Healthcare;Financial Services;Consumer,North America;Europe;Asia-Pacific;Latin America;Global,,,ks_v1:warburg_pincus
+,Nordic Capital,Buyout;Growth,Healthcare;Technology;Financial Services,Europe;North America,,,ks_v1:nordic_capital
+,Oaktree,Credit;Distressed;Real Estate;Infrastructure,Diversified;Financial Services;Energy;Industrials,North America;Europe;Asia-Pacific;Global,,,ks_v1:oaktree
+,New Mountain,Buyout;Growth;Credit,Healthcare;Technology;Financial Services;Industrials,North America,,,ks_v1:new_mountain
+,Platinum Equity,Buyout,Industrials;Technology;Diversified,North America;Europe;Global,,,ks_v1:platinum_equity
+,Accel-KKR,Buyout;Growth,Technology,North America;Europe,,,ks_v1:accel_kkr
+,TrueBridge,Fund-of-Funds;Venture;Secondaries,Technology,North America;Global,,,ks_v1:truebridge
+,Charlesbank,Buyout;Credit,Consumer;Healthcare;Industrials;Technology,North America,,,ks_v1:charlesbank
+,Searchlight,Buyout;Growth;Credit,Technology;Consumer;Financial Services,North America;Europe,,,ks_v1:searchlight
+,RCP Advisors,Fund-of-Funds;Secondaries,Diversified,North America,,,ks_v1:rcp_advisors
+,Bridgepoint,Buyout;Credit,Consumer;Healthcare;Financial Services;Industrials,Europe;North America,,,ks_v1:bridgepoint
+,General Catalyst,Venture;Growth,Technology;Healthcare,North America;Global,,,ks_v1:general_catalyst
+,Clearlake,Buyout;Credit;Distressed,Technology;Industrials;Consumer,North America,,,ks_v1:clearlake
+,Bain Capital,Buyout;Growth;Credit;Venture;Real Estate,Technology;Healthcare;Financial Services;Consumer;Industrials,North America;Europe;Asia-Pacific;Global,,,ks_v1:bain_capital
+,Providence,Buyout;Growth,Technology;Consumer,North America;Europe;Global,,,ks_v1:providence
+,Ares Corporate,Credit;Buyout,Diversified;Financial Services;Industrials,North America;Europe;Global,,,ks_v1:ares_corporate
+,KPS Special Situations,Buyout;Distressed,Industrials,North America;Europe,,,ks_v1:kps_special_situations
+,EnCap,Buyout;Growth,Energy,North America,,,ks_v1:encap
+,EnerVest,Buyout,Energy,North America,,,ks_v1:enervest
+,Lightspeed,Venture;Growth,Technology;Consumer,North America;Asia-Pacific;Global,,,ks_v1:lightspeed
+,Levine Leichtman,Credit;Buyout;Growth,Consumer;Industrials;Financial Services;Healthcare,North America,,,ks_v1:levine_leichtman
+,Summit Partners,Growth;Venture;Buyout,Technology;Healthcare;Financial Services,North America;Europe,,,ks_v1:summit_partners
+,Wellspring,Buyout,Industrials;Consumer;Healthcare,North America,,,ks_v1:wellspring
+,Peak Rock,Buyout;Credit,Industrials;Consumer;Diversified,North America,,,ks_v1:peak_rock
+,Cressey & Company,Buyout;Growth,Healthcare,North America,,,ks_v1:cressey_company
+,AlpInvest,Secondaries;Fund-of-Funds,Diversified,North America;Europe;Global,,,ks_v1:alpinvest
+,Berkshire,Buyout;Growth,Consumer;Industrials;Healthcare;Financial Services,North America,,,ks_v1:berkshire
+,Audax,Buyout;Credit,Industrials;Consumer;Healthcare;Technology,North America,,,ks_v1:audax
+,Pantheon,Secondaries;Fund-of-Funds,Diversified,North America;Europe;Asia-Pacific;Global,,,ks_v1:pantheon
+,Vista,Buyout;Growth,Technology,North America;Europe;Global,,,ks_v1:vista
+,Permira,Buyout;Growth;Credit,Technology;Consumer;Healthcare;Financial Services,Europe;North America;Asia-Pacific;Global,,,ks_v1:permira
+,Centerbridge,Buyout;Distressed;Credit,Financial Services;Consumer;Industrials,North America;Europe,,,ks_v1:centerbridge
+,CVC,Buyout;Credit,Consumer;Financial Services;Healthcare;Industrials,Europe;North America;Asia-Pacific;Global,,,ks_v1:cvc
+,Francisco,Buyout;Growth;Credit,Technology,North America;Europe;Global,,,ks_v1:francisco
+,General Atlantic,Growth;Venture,Technology;Consumer;Healthcare;Financial Services,North America;Europe;Asia-Pacific;Latin America;Global,,,ks_v1:general_atlantic
+,Thomas H. Lee,Buyout,Consumer;Financial Services;Healthcare,North America,,,ks_v1:thomas_h_lee
+,Clayton Dubilier & Rice,Buyout,Industrials;Consumer;Healthcare;Financial Services,North America;Europe,,,ks_v1:clayton_dubilier_rice
+,Triton,Buyout;Distressed,Industrials;Consumer,Europe,,,ks_v1:triton
+,Riverside,Buyout,Consumer;Healthcare;Industrials;Technology,North America;Europe;Asia-Pacific;Global,,,ks_v1:riverside
+,Pomona,Secondaries;Fund-of-Funds,Diversified,North America;Europe;Global,,,ks_v1:pomona
+,Ripplewood,Buyout,Industrials;Financial Services,North America;Asia-Pacific;Global,,,ks_v1:ripplewood
+,Khosla,Venture,Technology;Energy,North America;Global,,,ks_v1:khosla
+,First Reserve,Buyout;Growth,Energy,North America;Europe;Global,,,ks_v1:first_reserve
+,ABRY,Buyout,Technology,North America,,,ks_v1:abry
+,Andreessen Horowitz LSV,Venture;Growth,Technology,North America;Global,,,ks_v1:andreessen_horowitz_lsv
+,Waterland Private,Buyout,Industrials;Consumer;Healthcare,Europe,,,ks_v1:waterland_private
+,CapMan,Buyout;Real Estate;Infrastructure,Consumer;Industrials;Diversified,Europe,,,ks_v1:capman
+,Cortec Group,Buyout,Consumer;Healthcare;Industrials,North America,,,ks_v1:cortec_group
+,Charterhouse,Buyout,Consumer;Financial Services;Healthcare;Industrials,Europe,,,ks_v1:charterhouse
+,Tailwind,Buyout,Consumer;Industrials,North America,,,ks_v1:tailwind
+,"Hicks, Muse, Tate & Furst",Buyout,Consumer;Industrials;Financial Services,North America,,,ks_v1:hicks_muse_tate_furst
+,Lightstone,Venture;Growth,Healthcare;Technology,North America,,,ks_v1:lightstone
+,Fairview,Fund-of-Funds;Secondaries,Diversified,North America,,,ks_v1:fairview
+,Inflexion,Buyout;Growth,Consumer;Healthcare;Industrials;Financial Services,Europe,,,ks_v1:inflexion
+,Torchlight Debt,Real Estate;Credit,Diversified,North America,,,ks_v1:torchlight_debt
+,EnCap Flatrock Midstream,Buyout;Growth,Energy,North America,,,ks_v1:encap_flatrock_midstream
+,Polaris,Buyout;Growth,Consumer;Industrials;Healthcare,North America;Europe,,,ks_v1:polaris
+,Equistone,Buyout,Consumer;Industrials;Healthcare,Europe,,,ks_v1:equistone
+,Coller Capital,Secondaries,Diversified,Global,5000.0,10000.0,ks_v1:coller_capital
+,Cinven,Buyout,Healthcare;Financial Services;Technology,Europe;Global,8000.0,13000.0,ks_v1:cinven
+,Advent International,Buyout;Growth,Diversified,Global;North America;Europe;Latin America,20000.0,25000.0,ks_v1:advent_international
+,Apollo,Credit;Buyout;Growth;Real Estate;Infrastructure,Diversified,Global;North America,20000.0,25000.0,ks_v1:apollo
+,Vista Equity Partners,Buyout;Growth,Technology,Global;North America,12000.0,20000.0,ks_v1:vista_equity_partners
+,General Atlantic,Growth,Technology;Healthcare;Financial Services;Consumer,Global,5000.0,9000.0,ks_v1:general_atlantic
+,Summit Partners,Growth;Buyout,Technology;Healthcare;Consumer,North America;Europe,3000.0,10000.0,ks_v1:summit_partners
+,TA Associates,Growth;Buyout,Technology;Financial Services;Healthcare;Consumer,Global;North America,5000.0,10000.0,ks_v1:ta_associates
+,Avenue,Credit;Distressed,Diversified,Global,2000.0,6000.0,ks_v1:avenue
+,Oaktree,Credit;Distressed;Real Estate,Diversified,Global,5000.0,15000.0,ks_v1:oaktree
+,GTCR,Buyout;Growth,Healthcare;Financial Services;Technology,North America,5000.0,11000.0,ks_v1:gtcr
+,Welsh Carson Anderson & Stowe,Buyout;Growth,Healthcare;Technology,North America,3000.0,5000.0,ks_v1:welsh_carson_anderson_stowe
+,American Industrial Partners,Buyout,Industrials,North America,2000.0,5000.0,ks_v1:american_industrial_partners
+,Berkshire Partners,Buyout;Growth,Diversified,North America,4000.0,8000.0,ks_v1:berkshire_partners
+,Bridgepoint,Buyout;Growth;Credit,Diversified,Europe;Global,5000.0,9000.0,ks_v1:bridgepoint
+,Charlesbank,Buyout;Credit,Diversified,North America,3000.0,6000.0,ks_v1:charlesbank
+,Technology Crossover,Growth;Buyout,Technology,Global;North America,3000.0,12000.0,ks_v1:technology_crossover
+,LLR Partners,Growth;Buyout,Technology;Healthcare;Financial Services,North America,1500.0,3000.0,ks_v1:llr_partners
+,Spark Capital,Venture;Growth,Technology;Consumer,North America,400.0,2000.0,ks_v1:spark_capital
+,JMI Equity,Growth,Technology,North America,500.0,3000.0,ks_v1:jmi_equity
+,Rubicon Technology Partners,Buyout,Technology,North America,500.0,2000.0,ks_v1:rubicon_technology_partners
+,Atlas Partners,Buyout,Diversified,North America,300.0,1500.0,ks_v1:atlas_partners
+,Audax Group,Buyout;Credit,Diversified,North America,2000.0,6000.0,ks_v1:audax_group
+,BC Partners,Buyout;Credit,Diversified,Europe;North America,7000.0,11000.0,ks_v1:bc_partners
+,Onex Partners,Buyout,Diversified,North America;Europe,5000.0,8000.0,ks_v1:onex_partners
+,Siris Capital,Buyout;Credit,Technology,North America,1500.0,3500.0,ks_v1:siris_capital
+,Fortress Investment Group,Credit;Distressed;Real Estate,Diversified,Global,3000.0,6000.0,ks_v1:fortress_investment_group
+,FS Investments,Credit,Diversified,North America,1000.0,3000.0,ks_v1:fs_investments

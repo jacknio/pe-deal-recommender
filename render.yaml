@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: pe-deal-recommender
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/profiles
+    autoDeployTrigger: commit
+    envVars:
+      - key: PE_DISABLE_SCORE_CACHE
+        value: "1"
+      - key: PE_DISABLE_TT_TEXT
+        value: "1"

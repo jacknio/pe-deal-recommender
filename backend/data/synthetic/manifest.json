@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "profile": "synthetic",
+  "dataset_hash": "7c2ee89329543da930153f4ddc0970b1c45c8a7929c0ed5af997e35941c5e5ca",
+  "row_counts": {
+    "investors": 100,
+    "funds": 4780,
+    "interactions": 12480
+  },
+  "built_at": "2026-04-23T23:35:39.514414+00:00",
+  "include_ppm_text": false,
+  "failed_fund_pct": 0.1969848132136127,
+  "is_synthetic": true,
+  "generator_version": "1.0",
+  "generator_seed": 42,
+  "profile_type": "statistical_bootstrap"
+}

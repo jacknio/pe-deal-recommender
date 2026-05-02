@@ -1,0 +1,11 @@
+{
+  "source": "psers_unique_funds",
+  "run_at": "2026-04-22T23:36:57.618868+00:00",
+  "psers_irr_valid": 142,
+  "already_in_funds": 54,
+  "new_funds_added": 88,
+  "new_gp_firms_added": 68,
+  "new_interactions_added": 88,
+  "first_new_fund_id": 2102,
+  "dry_run": false
+}

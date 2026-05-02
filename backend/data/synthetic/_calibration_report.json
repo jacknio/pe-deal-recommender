@@ -1,0 +1,34 @@
+{
+  "schema_version": "calibration_v1",
+  "checks": {},
+  "ks": {
+    "target_size_usd_millions": 0.7196659415199838,
+    "realized_irr": 0.11707223352777663,
+    "realized_multiple": 0.34790639225477105,
+    "commitment_usd_millions": 0.21624032414126748
+  },
+  "chi2": {
+    "strategy": {
+      "chi2": 0.9245933041146724,
+      "n_categories": 8
+    },
+    "sector": {
+      "chi2": 0.3839641455722583,
+      "n_categories": 7
+    },
+    "geography": {
+      "chi2": 0.41925322340621973,
+      "n_categories": 4
+    }
+  },
+  "mi": {
+    "real_strategy_vintage": 0.008509444785064154,
+    "synth_strategy_vintage": 0.0019664241398879975
+  },
+  "nn_ratio_funds": 19.655764018583906,
+  "verdicts": {
+    "ks_irr_ok": true,
+    "ks_mult_ok": true,
+    "nn_ratio_ok": true
+  }
+}

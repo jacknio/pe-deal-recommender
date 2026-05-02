@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "n_funds_target": 5000,
+  "archetype_counts": {
+    "Pension_Mega": 10,
+    "Pension_Mid": 25,
+    "Sovereign": 8,
+    "Endowment": 20,
+    "Corporate": 10,
+    "Insurance": 8,
+    "AssetManager": 12,
+    "FamilyOffice": 7
+  },
+  "strategy_mix_target": {
+    "Buyout": 0.5,
+    "Growth": 0.18,
+    "Venture": 0.12,
+    "Credit": 0.08,
+    "Secondaries": 0.06,
+    "Real Estate": 0.04,
+    "Infrastructure": 0.02
+  },
+  "vintage_deltas": {
+    "2006": -0.03,
+    "2007": -0.03,
+    "2008": -0.03,
+    "2009": 0.05,
+    "2010": 0.05,
+    "2011": 0.05,
+    "2012": 0.05,
+    "2013": 0.02,
+    "2014": 0.02,
+    "2015": 0.02,
+    "2016": 0.0,
+    "2017": 0.0,
+    "2018": 0.0,
+    "2019": -0.01,
+    "2020": -0.01,
+    "2021": -0.04,
+    "2022": -0.02,
+    "2023": -0.02,
+    "2024": -0.02,
+    "2025": -0.02,
+    "2026": -0.02
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "before": {
+    "investors": 14,
+    "funds": 3437,
+    "interactions": 4026
+  },
+  "r1": {
+    "aware_super_interactions_dropped": 623,
+    "stub_funds_dropped": 9
+  },
+  "r4": {
+    "whole_gp_rows": 669,
+    "vintage_zero_rows": 222,
+    "overlap": 100,
+    "dropped_total": 791
+  },
+  "r5": {
+    "fund_ids_remapped": 0,
+    "funds_after_dedup": 2637,
+    "orphan_interactions_dropped": 668,
+    "bad_date_interactions_dropped": 0,
+    "nan_commit_interactions_dropped": 75,
+    "tranches_collapsed": 1,
+    "interactions_after": 2659
+  },
+  "after": {
+    "investors": 14,
+    "funds": 2637,
+    "interactions": 2659
+  }
+}

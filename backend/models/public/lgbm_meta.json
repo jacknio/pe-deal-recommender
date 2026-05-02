@@ -1,0 +1,44 @@
+{
+  "profile": "public",
+  "version": "v0.2-lgbm-lambdarank",
+  "trained_at": "2026-04-24T00:15:09.505084+00:00",
+  "feature_columns": [
+    "type",
+    "region",
+    "risk_profile",
+    "aum_usd_millions",
+    "typical_bite_min",
+    "typical_bite_max",
+    "gp_firm_name",
+    "strategy",
+    "sector",
+    "geography",
+    "fund_sequence_number",
+    "vintage_year",
+    "target_size_usd_millions",
+    "size_fit",
+    "geo_match"
+  ],
+  "categorical_features": [
+    "type",
+    "region",
+    "risk_profile",
+    "gp_firm_name",
+    "strategy",
+    "sector",
+    "geography"
+  ],
+  "split_strategy": "per_lp_random_80_20",
+  "holdout_vintage_start": 2023,
+  "neg_per_pos": 5,
+  "seed": 42,
+  "balance_lps": false,
+  "metrics": {
+    "n_train": 12762,
+    "n_val": 3192,
+    "val_ndcg_at_5": 0.3533652445406479,
+    "val_ndcg_at_10": 0.29952354974091655,
+    "val_mrr": 0.5379761904761904,
+    "hit_at_10": 0.9
+  }
+}

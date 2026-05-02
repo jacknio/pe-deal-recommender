@@ -1,0 +1,18 @@
+{
+  "baseline_captured_at": "2026-04-20",
+  "investors": 4,
+  "funds": 2093,
+  "interactions": 2023,
+  "investor_names": [
+    "CalPERS",
+    "Florida SBA",
+    "NYSCRF",
+    "WSIB"
+  ],
+  "fund_ids_for_baseline_lps": {
+    "CalPERS": 462,
+    "NYSCRF": 134,
+    "WSIB": 435,
+    "Florida SBA": 992
+  }
+}

@@ -1,0 +1,15 @@
+CPPIB Private Equity Relationships Established as at September 30, 2025
+Source: https://example/
+
+All Figures as at September 30, 2025 (except where footnoted)
+
+Columns: Relationship | Currency | Vintage Year | Deal Commitment | Paid in Capital
+
+Example Fund I|USD|2020|500|450
+Example Fund II|EUR|2022|300|180
+Example Fund III|USD|2025|1000|50
+Malformed Row Only Two Fields|USD
+Some Footnote Text At End
+
+Notes:
+(1) Paid in Capital is net capital called.

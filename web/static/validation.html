@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Validation Package · PE Recommender</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Cambria, Georgia, 'Times New Roman', serif;
+      color: #111;
+      background: #fff;
+      padding: 40px 60px;
+      max-width: 960px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+    h1 { font-size: 28px; margin-bottom: 4px; border-bottom: 2px solid #111; padding-bottom: 8px; }
+    h2 { font-size: 20px; margin-top: 36px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+    h3 { font-size: 15px; margin-top: 20px; }
+    .meta { color: #555; font-size: 13px; margin-bottom: 24px; }
+    .panel { margin-bottom: 24px; }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 8px; }
+    th, td { padding: 6px 10px; border: 1px solid #bbb; text-align: left; vertical-align: top; }
+    th { background: #f5f5f5; }
+    pre { background: #f8f8f8; padding: 10px; font-size: 12px; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+    .sr-control { color: #555; font-size: 11px; font-style: italic; margin-left: 6px; }
+    .nav-back { display: inline-block; margin-bottom: 16px; font-size: 13px; }
+    @media print {
+      body { padding: 20px; max-width: none; }
+      pre { background: #fff; border: 1px solid #ccc; }
+      .nav-back { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="nav-back" href="/">&larr; Back to app</a>
+  <h1>Validation Package</h1>
+  <p class="meta">PE Fund Recommender · <span id="profile-name">loading...</span></p>
+
+  <div class="panel">
+    <h2>1. Model Card<span class="sr-control">SR-11-7: Model development</span></h2>
+    <div id="model-card">loading...</div>
+  </div>
+
+  <div class="panel">
+    <h2>2. Evaluation Metrics<span class="sr-control">SR-11-7: Model validation</span></h2>
+    <div id="metrics">loading...</div>
+  </div>
+
+  <div class="panel">
+    <h2>3. Drift Monitoring<span class="sr-control">SR-11-7: Ongoing monitoring</span></h2>
+    <div id="drift">loading...</div>
+  </div>
+
+  <div class="panel">
+    <h2>4. Explainability Groups<span class="sr-control">SR-11-7: Model development + validation</span></h2>
+    <div id="explain-groups">loading...</div>
+  </div>
+
+  <div class="panel">
+    <h2>5. Data Quality Distribution<span class="sr-control">SR-11-7: Data</span></h2>
+    <div id="data-quality">loading...</div>
+  </div>
+
+  <div class="panel">
+    <h2>6. Training Summary<span class="sr-control">SR-11-7: Model development</span></h2>
+    <div id="training-summary">loading...</div>
+  </div>
+
+  <script>
+    async function j(url) {
+      try {
+        const r = await fetch(url);
+        if (!r.ok) return { error: 'HTTP ' + r.status };
+        return await r.json();
+      } catch (e) { return { error: e.message }; }
+    }
+
+    function esc(s) {
+      if (s == null) return '';
+      return String(s).replace(/[&<>"']/g, c =>
+        ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function table(rows, cols) {
+      const header = cols.map(c => `<th>${esc(c)}</th>`).join('');
+      const body = rows.map(r =>
+        '<tr>' + cols.map(c => `<td>${esc(typeof r[c] === 'number' ? r[c].toFixed(4) : r[c])}</td>`).join('') + '</tr>'
+      ).join('');
+      return `<table><thead><tr>${header}</tr></thead><tbody>${body}</tbody></table>`;
+    }
+
+    (async () => {
+      const [card, metrics, drift, groups, dq, train] = await Promise.all([
+        j('/api/model-card'),
+        j('/api/metrics'),
+        j('/api/drift'),
+        j('/api/explain-groups'),
+        j('/api/data-quality-distribution'),
+        j('/api/training-summary'),
+      ]);
+
+      document.getElementById('profile-name').textContent =
+        card.profile || metrics.profile || dq.profile || '(active profile)';
+
+      document.getElementById('model-card').innerHTML = card.has_model
+        ? `<pre>${esc(JSON.stringify(card, null, 2))}</pre>`
+        : '<p><em>No LGBM model card for this profile.</em></p>';
+
+      const ablation = (metrics.ablation || {});
+      const warmExps = ablation.experiments || [];
+      const coldBlock = ablation.cold_start || {};
+      let html = '<h3>Warm-start (holdout vintage ' +
+        esc(ablation.holdout_vintage_start || '?') + '+)</h3>';
+      html += warmExps.length
+        ? table(warmExps, ['name','scorer_family','ndcg_at_10','hit_at_10','mrr','n_evaluated_lps'])
+        : '<p><em>No warm-start experiments.</em></p>';
+      html += '<h3>Cold-start</h3>';
+      if (coldBlock.status === 'evaluated') {
+        html += `<p>n_cold_funds = ${esc(coldBlock.n_cold_funds)} · n_lps_evaluated = ${esc(coldBlock.n_lps_evaluated)}</p>`;
+        html += table(coldBlock.experiments || [],
+          ['name','scorer_family','ndcg_at_10','hit_at_10','mrr']);
+      } else if (coldBlock.status === 'insufficient_data') {
+        html += '<p><em>Insufficient cold-start data.</em></p>';
+      } else {
+        html += '<p><em>Cold-start fold has not been run on this profile yet.</em></p>';
+      }
+      document.getElementById('metrics').innerHTML = html;
+
+      document.getElementById('drift').innerHTML =
+        `<pre>${esc(JSON.stringify(drift, null, 2))}</pre>`;
+
+      const g = groups.groups || {};
+      const groupRows = Object.entries(g).map(([k, v]) =>
+        ({ group: k, label: v.label, color: v.color }));
+      document.getElementById('explain-groups').innerHTML =
+        groupRows.length ? table(groupRows, ['group','label','color'])
+                         : '<p><em>No explain groups configured.</em></p>';
+
+      const dist = dq.distribution || {};
+      const dqRows = Object.entries(dist).map(([k,v]) => ({ tier: k, count: v }));
+      document.getElementById('data-quality').innerHTML =
+        `<p>Total investors: <strong>${esc(dq.total)}</strong></p>` +
+        (dqRows.length ? table(dqRows, ['tier','count']) : '<p><em>No data-quality tiers present.</em></p>');
+
+      document.getElementById('training-summary').innerHTML =
+        `<pre>${esc(JSON.stringify(train, null, 2))}</pre>`;
+    })();
+  </script>
+</body>
+</html>

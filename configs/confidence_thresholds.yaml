@@ -1,0 +1,8 @@
+# Ensemble-uncertainty thresholds for confidence classification.
+# Percentiles reference the std distribution across the training set.
+# See docs/superpowers/specs/2026-04-21-dual-sided-pivot-design.md §4.4.
+confidence_thresholds:
+  high_below_percentile: 40
+  medium_below_percentile: 75
+  # std percentiles above medium_below_percentile map to "exploratory"
+  std_reference_percentile: 95

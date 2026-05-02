@@ -1,0 +1,14 @@
+{
+  "schema_version": "v1",
+  "profile": "public",
+  "dataset_hash": "bc9559f286b943144ebab24f21fbc0114641592c5ebea4340d33e0e5d8a6cf9a",
+  "row_counts": {
+    "investors": 14,
+    "funds": 2637,
+    "interactions": 2659
+  },
+  "built_at": "2026-04-24T01:12:26.835807+00:00",
+  "include_ppm_text": false,
+  "failed_fund_pct": 0.10826861580630424,
+  "cleaned_by": "clean_public_profile (R1+R4+R5)"
+}

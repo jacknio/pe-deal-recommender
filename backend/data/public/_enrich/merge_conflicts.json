@@ -1,0 +1,3523 @@
+[
+  {
+    "fund_id": 30,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 81,
+    "column": "strategy",
+    "observed": "Buyout",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 83,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 84,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 85,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 86,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 114,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 125,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 173,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 258,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 259,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 260,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 419,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 420,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 421,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 487,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 582,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 649,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 770,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 853,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 854,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 855,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 878,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 879,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 880,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 881,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 882,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 883,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 975,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 986,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 987,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 988,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 989,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1026,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1042,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1043,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1048,
+    "column": "strategy",
+    "observed": "Mezzanine",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1054,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1055,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1056,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1057,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1058,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1318,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1347,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1352,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1353,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1467,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1487,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1488,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1553,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1554,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1555,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1571,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1573,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1574,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1575,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1576,
+    "column": "strategy",
+    "observed": "Real Estate",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1879,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Growth",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1952,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2030,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2031,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2032,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2033,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2034,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2035,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2036,
+    "column": "strategy",
+    "observed": "Infrastructure",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2037,
+    "column": "strategy",
+    "observed": "Infrastructure",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2038,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2039,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2040,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2041,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2042,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2043,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2044,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2045,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2046,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2047,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 13,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 14,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 15,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 16,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 17,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 18,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 23,
+    "column": "sector",
+    "observed": "Financial",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 30,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 81,
+    "column": "sector",
+    "observed": "Communications",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 83,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 84,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 85,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 86,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 114,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 115,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 116,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 117,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 118,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 119,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 125,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 173,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 256,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 258,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 259,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 260,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 269,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 270,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 271,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 272,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 273,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 397,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 414,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 415,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 419,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 420,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 421,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 422,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 423,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 487,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 582,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 596,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 649,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 733,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 734,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 735,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 770,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 771,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 853,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 854,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 855,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 861,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 862,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 863,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 975,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 986,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 987,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 988,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 989,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1026,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1041,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1042,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1043,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1048,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1054,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1055,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1056,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1057,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1058,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1178,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1217,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1318,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1328,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1467,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1487,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1488,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1550,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1551,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1553,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1554,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1555,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1571,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1573,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1574,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1575,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1576,
+    "column": "sector",
+    "observed": "Real Estate",
+    "enriched": "Financial Services",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1879,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1939,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1940,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1952,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1954,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2005,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2030,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2031,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2032,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2033,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2034,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2035,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2036,
+    "column": "sector",
+    "observed": "Infrastructure",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2037,
+    "column": "sector",
+    "observed": "Infrastructure",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2038,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2039,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2040,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2041,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2042,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2043,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2044,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2045,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2046,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2047,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 12,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 13,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 14,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 15,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 16,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 17,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 18,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 23,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 30,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 81,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 83,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 84,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 85,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 86,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 114,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 115,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 116,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 117,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 118,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 119,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 125,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 173,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 256,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 258,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 259,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 260,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 269,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 270,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 271,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 272,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 273,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 368,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 369,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 397,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 414,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 415,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 419,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 420,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 421,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 422,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 423,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 430,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 487,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 582,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 596,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 649,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 733,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 734,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 735,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 770,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 771,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 853,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 854,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 855,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 861,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 862,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 863,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 878,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 879,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 880,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 881,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 882,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 883,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 975,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 986,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 987,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 988,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 989,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1026,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1041,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1042,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1043,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1048,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1054,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1055,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1056,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1057,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1058,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1178,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1217,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1318,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1328,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1347,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1352,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1353,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1467,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1487,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1488,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1550,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1551,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1553,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1554,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1555,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1571,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1573,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1574,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1575,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1576,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1879,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Global",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1939,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1940,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 1952,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2005,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2030,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2031,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2032,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2033,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2034,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2035,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2036,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2037,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2038,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2039,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2040,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2041,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2042,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2043,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2044,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2045,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2046,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 2047,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "brochure"
+  },
+  {
+    "fund_id": 19,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 33,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 34,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 35,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 51,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 52,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 53,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 147,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 162,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 204,
+    "column": "strategy",
+    "observed": "Buyout",
+    "enriched": "Venture",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 207,
+    "column": "strategy",
+    "observed": "Buyout",
+    "enriched": "Venture",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 309,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 319,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 324,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 325,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 650,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 749,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 750,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 751,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 867,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 868,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 905,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 906,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 911,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1028,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1029,
+    "column": "strategy",
+    "observed": "Mezzanine",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1030,
+    "column": "strategy",
+    "observed": "Mezzanine",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1123,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1124,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1125,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1172,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1332,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1333,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1334,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1335,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1386,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1388,
+    "column": "strategy",
+    "observed": "Credit",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1542,
+    "column": "strategy",
+    "observed": "Mezzanine",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1543,
+    "column": "strategy",
+    "observed": "Mezzanine",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1662,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1665,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Credit",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1685,
+    "column": "strategy",
+    "observed": "Special Sits",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1914,
+    "column": "strategy",
+    "observed": "Venture",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1919,
+    "column": "strategy",
+    "observed": "Co-Investment",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1920,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1921,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1922,
+    "column": "strategy",
+    "observed": "Secondary",
+    "enriched": "Secondaries",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1981,
+    "column": "strategy",
+    "observed": "Growth",
+    "enriched": "Buyout",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 47,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 48,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 50,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 52,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 53,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 89,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 90,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 91,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 92,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 93,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 147,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 159,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 160,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 162,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 166,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 167,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 168,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 204,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 207,
+    "column": "sector",
+    "observed": "Healthcare",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 280,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 281,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 282,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 283,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 284,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 285,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 306,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 323,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 324,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 325,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 381,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 382,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 570,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 618,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 650,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 791,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 810,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 811,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 867,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 868,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 911,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 914,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 959,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1006,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1011,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1028,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1029,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1030,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1172,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1243,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1268,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1269,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1332,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1333,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1334,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1335,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1388,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1439,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1542,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1543,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Industrials",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1685,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1914,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1935,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Consumer",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1972,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1973,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1974,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1975,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1976,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1977,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1978,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Healthcare",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1981,
+    "column": "sector",
+    "observed": "Diversified",
+    "enriched": "Technology",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 19,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 33,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 34,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 35,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 47,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 48,
+    "column": "geography",
+    "observed": "Europe",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 50,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 51,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 52,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 53,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 147,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 159,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 160,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 162,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 204,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 207,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 280,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 281,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 282,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 283,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 284,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 285,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 309,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 319,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 324,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 325,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 381,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 382,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 570,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 650,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 749,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 750,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 751,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 799,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 800,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 801,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 802,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 807,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 808,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 809,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 867,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 868,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 905,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 906,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 911,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 959,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1006,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1011,
+    "column": "geography",
+    "observed": "Asia",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1028,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1029,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1030,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1123,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1124,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1125,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1172,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1258,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1260,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1265,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1266,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1267,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1332,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1333,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1334,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1335,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1386,
+    "column": "geography",
+    "observed": "Global",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1388,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1439,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1542,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1543,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1662,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1665,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1685,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1914,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1919,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1920,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1921,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1922,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "North America",
+    "source": "gp_known_profile"
+  },
+  {
+    "fund_id": 1981,
+    "column": "geography",
+    "observed": "US",
+    "enriched": "Europe",
+    "source": "gp_known_profile"
+  }
+]

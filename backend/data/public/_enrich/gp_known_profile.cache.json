@@ -1,0 +1,1283 @@
+{
+  "ks_v1:abry": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:accel_kkr": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:advent_international": {
+    "geographies": [
+      "Global",
+      "North America",
+      "Europe",
+      "Latin America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 25000,
+    "target_fund_size_min_usd_millions": 20000
+  },
+  "ks_v1:alpinvest": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Secondaries",
+      "Fund-of-Funds"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:american_industrial_partners": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 5000,
+    "target_fund_size_min_usd_millions": 2000
+  },
+  "ks_v1:andreessen_horowitz_lsv": {
+    "geographies": [
+      "North America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:apollo": {
+    "geographies": [
+      "Global",
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Credit",
+      "Buyout",
+      "Growth",
+      "Real Estate",
+      "Infrastructure"
+    ],
+    "target_fund_size_max_usd_millions": 25000,
+    "target_fund_size_min_usd_millions": 20000
+  },
+  "ks_v1:ares_corporate": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Diversified",
+      "Financial Services",
+      "Industrials"
+    ],
+    "strategies": [
+      "Credit",
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:atlas_partners": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 1500,
+    "target_fund_size_min_usd_millions": 300
+  },
+  "ks_v1:audax": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer",
+      "Healthcare",
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:audax_group": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 6000,
+    "target_fund_size_min_usd_millions": 2000
+  },
+  "ks_v1:avenue": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Credit",
+      "Distressed"
+    ],
+    "target_fund_size_max_usd_millions": 6000,
+    "target_fund_size_min_usd_millions": 2000
+  },
+  "ks_v1:bain_capital": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services",
+      "Consumer",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit",
+      "Venture",
+      "Real Estate"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:bc_partners": {
+    "geographies": [
+      "Europe",
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 11000,
+    "target_fund_size_min_usd_millions": 7000
+  },
+  "ks_v1:berkshire": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Healthcare",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:berkshire_partners": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 8000,
+    "target_fund_size_min_usd_millions": 4000
+  },
+  "ks_v1:bridgepoint": {
+    "geographies": [
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 9000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:capman": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Real Estate",
+      "Infrastructure"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:centerbridge": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Consumer",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout",
+      "Distressed",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:charlesbank": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 6000,
+    "target_fund_size_min_usd_millions": 3000
+  },
+  "ks_v1:charterhouse": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Consumer",
+      "Financial Services",
+      "Healthcare",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:cinven": {
+    "geographies": [
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Financial Services",
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 13000,
+    "target_fund_size_min_usd_millions": 8000
+  },
+  "ks_v1:clayton_dubilier_rice": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer",
+      "Healthcare",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:clearlake": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology",
+      "Industrials",
+      "Consumer"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit",
+      "Distressed"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:coller_capital": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Secondaries"
+    ],
+    "target_fund_size_max_usd_millions": 10000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:cortec_group": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Healthcare",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:cressey_company": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:cvc": {
+    "geographies": [
+      "Europe",
+      "North America",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Consumer",
+      "Financial Services",
+      "Healthcare",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:encap": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Energy"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:encap_flatrock_midstream": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Energy"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:enervest": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Energy"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:equistone": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:fairview": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Fund-of-Funds",
+      "Secondaries"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:first_reserve": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Energy"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:fortress_investment_group": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Credit",
+      "Distressed",
+      "Real Estate"
+    ],
+    "target_fund_size_max_usd_millions": 6000,
+    "target_fund_size_min_usd_millions": 3000
+  },
+  "ks_v1:francisco": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:fs_investments": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 3000,
+    "target_fund_size_min_usd_millions": 1000
+  },
+  "ks_v1:general_atlantic": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services",
+      "Consumer"
+    ],
+    "strategies": [
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 9000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:general_catalyst": {
+    "geographies": [
+      "North America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:gtcr": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Financial Services",
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 11000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:hicks_muse_tate_furst": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:inflexion": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Consumer",
+      "Healthcare",
+      "Industrials",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:jmi_equity": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 3000,
+    "target_fund_size_min_usd_millions": 500
+  },
+  "ks_v1:khosla": {
+    "geographies": [
+      "North America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Energy"
+    ],
+    "strategies": [
+      "Venture"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:kps_special_situations": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout",
+      "Distressed"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:levine_leichtman": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Financial Services",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Credit",
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:lightspeed": {
+    "geographies": [
+      "North America",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer"
+    ],
+    "strategies": [
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:lightstone": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Technology"
+    ],
+    "strategies": [
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:llr_partners": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Growth",
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 3000,
+    "target_fund_size_min_usd_millions": 1500
+  },
+  "ks_v1:new_mountain": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Technology",
+      "Financial Services",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:nordic_capital": {
+    "geographies": [
+      "Europe",
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Technology",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:oaktree": {
+    "geographies": [
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Credit",
+      "Distressed",
+      "Real Estate"
+    ],
+    "target_fund_size_max_usd_millions": 15000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:onex_partners": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 8000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:pantheon": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Secondaries",
+      "Fund-of-Funds"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:peak_rock": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:permira": {
+    "geographies": [
+      "Europe",
+      "North America",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer",
+      "Healthcare",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:platinum_equity": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Industrials",
+      "Technology",
+      "Diversified"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:polaris": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:pomona": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Secondaries",
+      "Fund-of-Funds"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:providence": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:rcp_advisors": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Fund-of-Funds",
+      "Secondaries"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:ripplewood": {
+    "geographies": [
+      "North America",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Industrials",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:riverside": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Global"
+    ],
+    "sectors": [
+      "Consumer",
+      "Healthcare",
+      "Industrials",
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:rubicon_technology_partners": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 2000,
+    "target_fund_size_min_usd_millions": 500
+  },
+  "ks_v1:searchlight": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer",
+      "Financial Services"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:siris_capital": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": 3500,
+    "target_fund_size_min_usd_millions": 1500
+  },
+  "ks_v1:spark_capital": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Technology",
+      "Consumer"
+    ],
+    "strategies": [
+      "Venture",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 2000,
+    "target_fund_size_min_usd_millions": 400
+  },
+  "ks_v1:summit_partners": {
+    "geographies": [
+      "North America",
+      "Europe"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Consumer"
+    ],
+    "strategies": [
+      "Growth",
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 10000,
+    "target_fund_size_min_usd_millions": 3000
+  },
+  "ks_v1:ta_associates": {
+    "geographies": [
+      "Global",
+      "North America"
+    ],
+    "sectors": [
+      "Technology",
+      "Financial Services",
+      "Healthcare",
+      "Consumer"
+    ],
+    "strategies": [
+      "Growth",
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 10000,
+    "target_fund_size_min_usd_millions": 5000
+  },
+  "ks_v1:tailwind": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Industrials"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:technology_crossover": {
+    "geographies": [
+      "Global",
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Growth",
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": 12000,
+    "target_fund_size_min_usd_millions": 3000
+  },
+  "ks_v1:thomas_h_lee": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Consumer",
+      "Financial Services",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:torchlight_debt": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Diversified"
+    ],
+    "strategies": [
+      "Real Estate",
+      "Credit"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:triton": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer"
+    ],
+    "strategies": [
+      "Buyout",
+      "Distressed"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:truebridge": {
+    "geographies": [
+      "North America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Fund-of-Funds",
+      "Venture",
+      "Secondaries"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:vista": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Global"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:vista_equity_partners": {
+    "geographies": [
+      "Global",
+      "North America"
+    ],
+    "sectors": [
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 20000,
+    "target_fund_size_min_usd_millions": 12000
+  },
+  "ks_v1:warburg_pincus": {
+    "geographies": [
+      "North America",
+      "Europe",
+      "Asia-Pacific",
+      "Latin America",
+      "Global"
+    ],
+    "sectors": [
+      "Technology",
+      "Healthcare",
+      "Financial Services",
+      "Consumer"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:waterland_private": {
+    "geographies": [
+      "Europe"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:wellspring": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Industrials",
+      "Consumer",
+      "Healthcare"
+    ],
+    "strategies": [
+      "Buyout"
+    ],
+    "target_fund_size_max_usd_millions": null,
+    "target_fund_size_min_usd_millions": null
+  },
+  "ks_v1:welsh_carson_anderson_stowe": {
+    "geographies": [
+      "North America"
+    ],
+    "sectors": [
+      "Healthcare",
+      "Technology"
+    ],
+    "strategies": [
+      "Buyout",
+      "Growth"
+    ],
+    "target_fund_size_max_usd_millions": 5000,
+    "target_fund_size_min_usd_millions": 3000
+  }
+}

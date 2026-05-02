@@ -1,0 +1,37 @@
+# Claude Code harness state (per-user, not team content)
+.claude/
+docs/
+publish.sh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints (regenerated each training run; current ones also have
+# hardcoded macOS paths in training_summary.json — see design spec Day 1)
+*.ckpt
+backend/models/**/tt_text/
+.tmp_baseline/
+
+# OS / IDE cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Per-scraper raw parquet + contract JSON (regenerable; noisy)
+backend/data/*/_scrapes/
+backend/data/*/_raw/
+backend/data/_raw/
+
+# One-off snapshot archives produced for manual distribution
+*.zip
+.claire/
+docs/deck/rendered/
+.superpowers/

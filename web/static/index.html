@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PE Deal Recommender</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css?v=20260424h">
+</head>
+<body>
+
+  <!-- Top navigation bar -->
+  <header class="topbar">
+    <div class="topbar-brand">
+      <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+        <polyline points="16 7 22 7 22 13"></polyline>
+      </svg>
+      <span class="brand-name">PE Deal Recommender</span>
+    </div>
+    <div class="topbar-actions">
+      <div class="skin-toggle" id="skin-toggle" role="tablist" aria-label="Visual skin">
+        <button data-skin="editorial" role="tab">A · EDITORIAL</button>
+        <button data-skin="terminal"  role="tab">B · TERMINAL</button>
+      </div>
+      <div class="mode-toggle" id="mode-toggle" role="tablist" aria-label="Mode">
+        <button class="mode-btn active" data-mode="lp" onclick="switchMode('lp')" role="tab">LP Mode</button>
+        <button class="mode-btn" data-mode="gp" onclick="switchMode('gp')" role="tab">GP Mode</button>
+      </div>
+      <label class="profile-switch" title="Switch data profile">
+        Profile
+        <select id="profile-select" onchange="switchProfile(this.value)">
+          <option value="">—</option>
+        </select>
+      </label>
+      <button class="btn-outline" id="btn-metrics" onclick="showMetrics()">Model Metrics</button>
+      <span class="model-version-tag" id="model-version-tag">Model: —</span>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Left sidebar: investor browser -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 class="sidebar-title">Investors</h2>
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="text"
+            id="investor-search"
+            class="search-input"
+            placeholder="type, region, risk…"
+            oninput="filterInvestors(this.value)"
+          >
+        </div>
+        <p class="sidebar-count" id="sidebar-count"></p>
+      </div>
+      <div class="investor-list" id="investor-list">
+        <div class="list-loading">Loading investors…</div>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+
+      <!-- Welcome state (LP mode) -->
+      <div id="view-welcome" class="view active">
+        <section class="hero hero--lp">
+          <div class="hero-eyebrow">PE Deal Recommender · Live demo</div>
+
+          <h1 class="hero-headline">
+            An LP sees <span class="hero-n">4,000</span> funds a year.<br>
+            They diligence <span class="hero-n">30</span>.
+          </h1>
+
+          <p class="hero-body">
+            We rank both sides of that gap — funds for LPs, LPs for GPs —
+            in one engine. Every score ships with the features that moved it.
+          </p>
+
+          <div class="hero-stats" role="list">
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">4,000+</div>
+              <div class="hero-stat-label">funds raising <span class="dim">(industry)</span></div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">~30</div>
+              <div class="hero-stat-label">diligenced per LP <span class="dim">(industry)</span></div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">12–18</div>
+              <div class="hero-stat-label">months to close <span class="dim">(industry)</span></div>
+            </div>
+          </div>
+
+          <div class="hero-modes">
+            <div class="hero-mode"><span class="hero-mode-tag">LP Mode</span> rank funds for an investor</div>
+            <div class="hero-mode"><span class="hero-mode-tag">GP Mode</span> rank investors for a fund</div>
+          </div>
+
+          <div class="hero-cta">
+            <button class="btn-primary" onclick="tryCalpersDemo()">
+              Try it: CalPERS <span aria-hidden="true">→</span>
+            </button>
+            <button class="btn-outline" onclick="showMetrics()">Model metrics</button>
+          </div>
+
+          <div class="hero-tape" id="hero-tape">
+            <span class="hero-tape-dot" aria-hidden="true"></span>
+            <span class="hero-tape-live">Live</span>
+            <span class="hero-tape-sep">·</span>
+            <span id="hero-tape-counts">— LPs · — funds · — commitments</span>
+            <span class="hero-tape-sep">·</span>
+            <span>80-member text ensemble</span>
+            <span class="hero-tape-sep">·</span>
+            <span>LightGBM lambdarank</span>
+          </div>
+        </section>
+
+        <section class="hero-sample hero-sample--lp" id="hero-sample" aria-label="Sample recommendations">
+          <div class="hero-sample-cmd" id="hero-sample-cmd">
+            <span class="hero-sample-prompt" aria-hidden="true">$</span>
+            <span class="hero-sample-cmd-name">pe-recommender</span>
+            <span class="hero-sample-cmd-arg">--lp <em>CalPERS</em></span>
+            <span class="hero-sample-cmd-arg">--k 3</span>
+            <span class="hero-sample-cmd-arg">--explain</span>
+            <span class="hero-sample-caret" aria-hidden="true"></span>
+          </div>
+          <div class="hero-sample-grid" id="hero-sample-grid">
+            <div class="hero-sample-skeleton"></div>
+            <div class="hero-sample-skeleton"></div>
+            <div class="hero-sample-skeleton"></div>
+          </div>
+          <div class="hero-sample-note" id="hero-sample-note">
+            <span class="hero-sample-note-dot" aria-hidden="true"></span>
+            <span>Same scorer, same weights (v1.3). Click <em>Try it: CalPERS</em> to see the full top-10.</span>
+          </div>
+        </section>
+
+        <!-- GP-variant hero (visible when body[data-mode="gp"]) -->
+        <section class="hero hero--gp">
+          <div class="hero-eyebrow">PE Deal Recommender &middot; GP fundraising mode</div>
+
+          <h1 class="hero-headline">
+            A GP pitches <span class="hero-n">80</span> LPs to close <span class="hero-n">25</span>.
+          </h1>
+
+          <p class="hero-body">
+            We rank both sides of that gap &mdash; LPs for GPs, funds for LPs &mdash;
+            in one engine. Every score ships with the features that moved it.
+          </p>
+
+          <div class="hero-stats" role="list">
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">15&ndash;40</div>
+              <div class="hero-stat-label">LPs anchor a typical close</div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">3&ndash;5 yrs</div>
+              <div class="hero-stat-label">Between GP fundraises</div>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <div class="hero-stat-n">12&ndash;24 mo</div>
+              <div class="hero-stat-label">Fundraise window</div>
+            </div>
+          </div>
+
+          <div class="hero-modes">
+            <p style="font-size:12px;color:var(--text-muted);max-width:56ch;line-height:1.6;margin:0;">
+              LP mode: pick a pension, see which funds match.
+              <strong>GP mode: pick a fund, see which LPs to pitch &mdash; ranked by bite-size fit, strategy overlap, and vintage gap.</strong>
+            </p>
+          </div>
+
+          <div class="hero-cta">
+            <button class="btn-primary" onclick="tryGpDemo()">
+              Try it: pick a fund <span aria-hidden="true">&rarr;</span>
+            </button>
+            <button class="btn-outline" onclick="showMetrics()">Model metrics</button>
+          </div>
+
+          <div class="hero-tape" id="gp-hero-tape">
+            <span class="hero-tape-dot" aria-hidden="true"></span>
+            <span class="hero-tape-live">Live</span>
+            <span class="hero-tape-sep">&middot;</span>
+            <span id="gp-hero-tape-counts">&mdash; LPs modeled &middot; &mdash; commitments indexed &middot; features shown per rank</span>
+          </div>
+        </section>
+
+        <section class="hero-sample hero-sample--gp" id="gp-hero-sample" aria-label="GP sample recommendations">
+          <div class="hero-sample-cmd" id="gp-hero-sample-cmd">
+            <span class="hero-sample-prompt" aria-hidden="true">$</span>
+            <span class="hero-sample-cmd-name">pe-recommender</span>
+            <span class="hero-sample-cmd-arg">--gp <em id="gp-sample-fund-name">Blackstone Capital Partners VIII</em></span>
+            <span class="hero-sample-cmd-arg">--k 3</span>
+            <span class="hero-sample-cmd-arg">--explain</span>
+            <span class="hero-sample-caret" aria-hidden="true"></span>
+          </div>
+          <div class="hero-sample-grid" id="gp-hero-sample-grid">
+            <div class="hero-sample-skeleton"></div>
+            <div class="hero-sample-skeleton"></div>
+            <div class="hero-sample-skeleton"></div>
+          </div>
+          <div class="hero-sample-note">
+            <span class="hero-sample-note-dot" aria-hidden="true"></span>
+            <span>Same scorer, same weights (v1.3). Click <em>Try it: pick a fund</em> to see the full results.</span>
+          </div>
+        </section>
+      </div>
+
+      <!-- GP recommendations view -->
+      <div id="view-gp-recommendations" class="view">
+        <div class="reco-bar">
+          <div class="reco-investor" id="reco-fund-info"></div>
+        </div>
+        <p class="view-subhead" id="gp-subhead"></p>
+        <p class="page-kicker" id="gp-recs-kicker"></p>
+        <div class="grid-rail-wrap">
+          <div id="gp-results"></div>
+          <aside class="detail-rail" id="detail-rail-gp" aria-hidden="true">
+            <button class="rail-close" id="rail-close-gp" aria-label="Close detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+            </button>
+            <div class="rail-body" id="rail-body-gp"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Loading state -->
+      <div id="view-loading" class="view">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Fetching recommendations…</p>
+        </div>
+      </div>
+
+      <!-- Error state -->
+      <div id="view-error" class="view">
+        <div class="error-state">
+          <svg class="error-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <h2>Something went wrong</h2>
+          <p id="error-message"></p>
+          <button class="btn-primary" onclick="showView('view-welcome')">Go back</button>
+        </div>
+      </div>
+
+      <!-- Recommendations view -->
+      <div id="view-recommendations" class="view">
+        <div class="reco-bar">
+          <div class="reco-investor" id="reco-investor-info"></div>
+          <div class="reco-controls">
+            <label class="control-label">
+              Top K
+              <input type="number" id="k-input" class="k-input" value="10" min="1" max="50">
+            </label>
+            <button class="btn-primary" onclick="refreshRecommendations()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                <polyline points="23 4 23 10 17 10"></polyline>
+                <polyline points="1 20 1 14 7 14"></polyline>
+                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+              </svg>
+              Refresh
+            </button>
+          </div>
+        </div>
+        <p class="view-subhead" id="lp-subhead"></p>
+        <p class="page-kicker" id="lp-recs-kicker"></p>
+        <div class="model-tag-row" id="model-versions"></div>
+        <div class="grid-rail-wrap">
+          <div class="deal-grid" id="deal-grid"></div>
+          <aside class="detail-rail" id="detail-rail" aria-hidden="true">
+            <button class="rail-close" id="rail-close" aria-label="Close detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                <path d="M18 6L6 18M6 6l12 12"/>
+              </svg>
+            </button>
+            <div class="rail-body" id="rail-body"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Metrics view -->
+      <div id="view-metrics" class="view">
+        <div class="metrics-wrap">
+          <div class="metrics-topbar">
+            <h2>Model Evaluation Metrics</h2>
+            <button class="btn-outline" onclick="backFromMetrics()">← Back</button>
+          </div>
+          <p class="view-subhead" id="metrics-subhead">
+            How the recommender ranks actual commitments in the vintage ≥ 2023 holdout.
+            <span class="sub-mute">ablation · cold-start · training rollup</span>
+          </p>
+          <p class="page-kicker" id="metrics-kicker"></p>
+          <div id="metrics-content"></div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="/static/app.js?v=20260424g"></script>
+</body>
+</html>

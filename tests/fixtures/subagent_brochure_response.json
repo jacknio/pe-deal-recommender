@@ -1,0 +1,16 @@
+{
+  "abc123": {
+    "strategies": ["Buyout"],
+    "sectors": ["Technology", "Healthcare"],
+    "geographies": ["North America"],
+    "target_fund_size_min_usd_millions": 1000,
+    "target_fund_size_max_usd_millions": 5000
+  },
+  "def456": {
+    "strategies": ["Growth", "Venture"],
+    "sectors": ["Technology"],
+    "geographies": ["Global"],
+    "target_fund_size_min_usd_millions": 500,
+    "target_fund_size_max_usd_millions": 2000
+  }
+}

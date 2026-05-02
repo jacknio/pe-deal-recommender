@@ -1,0 +1,9 @@
+{
+  "source": "lp_realized_irr",
+  "run_at": "2026-04-22T21:28:57.829640+00:00",
+  "row_count": 54,
+  "coverage_pct": 5.67,
+  "filter_population_size": 952,
+  "errors": 88,
+  "wall_clock_seconds": 2.95
+}

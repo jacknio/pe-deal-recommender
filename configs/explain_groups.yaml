@@ -1,0 +1,27 @@
+explain_groups:
+  sector_match:
+    features: [strategy, sector]
+    color: "#3b82f6"
+  vintage_match:
+    features: [vintage_year, vintage_half]
+    color: "#10b981"
+  size_fit:
+    features:
+      - size_fit
+      - target_size_usd_millions
+      - aum_usd_millions
+      - typical_bite_min
+      - typical_bite_max
+    color: "#f59e0b"
+  gp_quality:
+    features: [gp_firm_name, gp_track_record_irr_percentile, fund_sequence_number]
+    color: "#8b5cf6"
+  lp_history_similarity:
+    features: [type, risk_profile]
+    color: "#ec4899"
+  geography_match:
+    features: [geo_match, geography, region]
+    color: "#14b8a6"
+  other:
+    features: ["*"]
+    color: "#94a3b8"

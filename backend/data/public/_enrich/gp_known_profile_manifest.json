@@ -1,0 +1,8 @@
+{
+  "source": "gp_known_profile",
+  "source_kind": "knowledge_seed_v1",
+  "run_at": "2026-04-23T17:17:28.927056+00:00",
+  "row_count": 86,
+  "failures": 20,
+  "provenance_note": "Rows here are built from widely-known public firm descriptions, not parsed SEC Form ADV Part 2 brochures. Less authoritative than brochure_strategies.csv; useful for bootstrapping coverage on non-Part-2A-filing firms (ERAs) and major GPs whose brochure extraction has not yet run."
+}

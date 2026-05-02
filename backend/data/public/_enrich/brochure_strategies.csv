@@ -1,0 +1,15 @@
+cik,firm_name,strategies,sectors,geographies,target_fund_size_min_usd_millions,target_fund_size_max_usd_millions,extraction_source_sha1
+,Blackstone,Credit;Distressed;Buyout;Growth;Real Estate;Infrastructure;Secondaries;Fund-of-Funds;Other,Healthcare;Technology;Diversified;Financial Services;Energy;Other,North America;Europe;Asia-Pacific;Latin America;Global,,,1baf7f4f9143b5724f47694b4ba938d46a75f933
+,Carlyle,Buyout;Growth;Credit;Real Estate;Infrastructure;Secondaries;Fund-of-Funds;Other,Technology;Healthcare;Consumer;Industrials;Financial Services;Energy;Diversified,North America;Europe;Asia-Pacific;Latin America;Global,14800.0,27000.0,41dae07f0435c5568f133a2b33c5846dff30dcb2
+,Thoma Bravo,Buyout;Growth,Technology,North America;Europe,,,1567a24201ab10d972a869f2d188b7ec8898abff
+,TPG,Buyout;Growth;Credit;Real Estate;Infrastructure;Other,Technology;Healthcare;Consumer;Financial Services;Other,North America;Europe;Asia-Pacific;Global,13000.0,13000.0,80248c3c8c0b7038c8776e109e67a762f3390bf9
+,EQT,Buyout;Growth;Venture;Credit;Infrastructure,Technology;Healthcare;Industrials;Energy;Other,Europe;North America;Asia-Pacific,,,eb570ef2767bc5e0ee0afe1230dee2ed63eeeb81
+,Lexington Partners,Secondaries;Fund-of-Funds;Other,Diversified,Global;North America;Europe;Asia-Pacific;Latin America,4000.0,22700.0,c317cfd86359621ad06bd11129a0ddd0609b3a15
+,Insight Partners,Growth;Buyout;Secondaries;Fund-of-Funds;Credit,Technology,Global,,,4eae5912e51ac53103d277fb5f395fb81a7227ac
+,Apollo,Buyout;Credit;Real Estate;Infrastructure;Distressed;Secondaries,Technology;Consumer;Financial Services;Energy;Industrials;Diversified,North America;Europe;Global,5400.0,25000.0,633a74f5d793800c6e2802a1bf2f0da8529143a3
+,KKR,Buyout;Growth;Credit;Real Estate;Infrastructure;Fund-of-Funds;Other,Technology;Healthcare;Consumer;Industrials;Financial Services;Energy;Diversified;Other,North America;Europe;Asia-Pacific;Latin America;Global,,,40d3e1c4be70b53a30327bc471e9b3da39695617
+,Cerberus,Buyout;Distressed;Credit;Real Estate;Venture;Growth,Financial Services;Industrials;Technology;Healthcare;Energy;Consumer;Diversified,North America;Europe;Asia-Pacific;Global,,,4f5aae5c8a8dbf9f666cc9cbde36ee6ca8388fc5
+,Silver Lake,Buyout;Growth;Credit,Technology,North America;Europe;Asia-Pacific;Global,20000.0,22000.0,69da45eaeb7b0027f472ff4830c2f0e7f58d4cb4
+,Francisco Partners,Buyout;Growth;Credit,Technology,North America;Europe;Global,,,1ae55b11f4e73fea102f83dfd5ce10511d8b69ea
+,Hellman & Friedman,Buyout;Growth,Technology;Healthcare;Financial Services;Consumer,North America;Europe,,,ba509c30e664fc1f1c0c71c1374d760f7a4c13eb
+,Advent International,Buyout;Growth,Technology;Healthcare;Consumer;Industrials;Financial Services,North America;Europe;Asia-Pacific;Latin America,2000.0,26000.0,230c10dde16bd59aa3638f706423338cd0b60443
