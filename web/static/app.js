@@ -591,25 +591,12 @@ function renderLpHeaderBadges(investors) {
   if (existing) existing.remove();
 
   const n = investors.length;
-  // Tally regions
-  const regionCounts = {};
-  for (const inv of investors) {
-    const r = inv.region || inv.preferred_region || 'Unknown';
-    regionCounts[r] = (regionCounts[r] || 0) + 1;
-  }
-  // Sort by count descending for display
-  const regionParts = Object.entries(regionCounts)
-    .sort((a, b) => b[1] - a[1])
-    .map(([r, c]) => `${r}: ${c}`)
-    .join(' · ');
-
   const wrap = document.createElement('div');
   wrap.id = 'lp-header-badges';
   wrap.style.cssText = 'display:inline-flex;align-items:center;gap:6px;';
 
   wrap.innerHTML = `
     <span class="lp-count-badge">${n} LPs</span>
-    <span class="lp-region-pill">${regionParts}</span>
   `;
 
   // Insert right after the skin toggle so the A/B pill stays first in the topbar;
