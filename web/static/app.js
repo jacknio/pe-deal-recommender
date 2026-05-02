@@ -253,6 +253,27 @@ function tryGpDemo() {
 // GP hero sample run — mirrors renderSampleRun() but shows top-3 LPs for a
 // canonical fund, demonstrating GP mode.
 let _gpHeroSampleLoaded = false;
+
+async function postJsonWithRetry(url, payload, attempts = 2) {
+  let lastError;
+  for (let i = 0; i < attempts; i += 1) {
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (res.ok) return await res.json();
+      const err = await res.json().catch(() => ({ detail: `HTTP ${res.status}` }));
+      lastError = new Error(err.detail || `HTTP ${res.status}`);
+    } catch (e) {
+      lastError = e;
+    }
+    if (i < attempts - 1) await new Promise(resolve => setTimeout(resolve, 900));
+  }
+  throw lastError || new Error('Request failed');
+}
+
 async function renderGpSampleRun() {
   const grid = document.getElementById('gp-hero-sample-grid');
   if (!grid || _gpHeroSampleLoaded) return;
@@ -271,13 +292,11 @@ async function renderGpSampleRun() {
   const cmdArg = document.getElementById('gp-sample-fund-name');
   if (cmdArg) cmdArg.textContent = fund.name || 'Fund';
   try {
-    const res = await fetch('/api/recommend-lps-for-fund', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({ fund_id: fundId, k: 3, retrieval_k: 50 }),
+    const data = await postJsonWithRetry('/api/recommend-lps-for-fund', {
+      fund_id: fundId,
+      k: 3,
+      retrieval_k: 50,
     });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
     const lps = (data.recommended_lps || []).slice(0, 3);
     if (!lps.length) { grid.innerHTML = ''; return; }
     grid.innerHTML = lps.map((lp, i) => buildGpHeroSampleCard(lp, i + 1)).join('');
@@ -675,20 +694,11 @@ async function fetchRecommendations() {
 
   let recoData;
   try {
-    const res = await fetch('/api/recommend', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        investor_id: currentInvestor.investorId,
-        k,
-        retrieval_k: Math.max(k * 10, 100),
-      }),
+    recoData = await postJsonWithRetry('/api/recommend', {
+      investor_id: currentInvestor.investorId,
+      k,
+      retrieval_k: Math.max(k * 10, 100),
     });
-    if (!res.ok) {
-      const err = await res.json().catch(() => ({ detail: res.statusText }));
-      throw new Error(err.detail || `HTTP ${res.status}`);
-    }
-    recoData = await res.json();
   } catch (e) {
     showError(e.message);
     return;
